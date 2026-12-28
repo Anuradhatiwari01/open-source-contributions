@@ -2,7 +2,7 @@
 
 **Anuradha Tiwari** · [@Anuradhatiwari01](https://github.com/Anuradhatiwari01)
 
-**85 pull requests** to 19 public repositories owned by others: **71 merged**, 13 open and 1 closed. Direct commits or bug reports cover 2 more repositories.
+**86 pull requests** to 19 public repositories owned by others: **75 merged**, 10 open and 1 closed. Direct commits or bug reports cover 2 more repositories.
 
 Star counts and statuses as of 28 December 2026.
 
@@ -10,18 +10,18 @@ Star counts and statuses as of 28 December 2026.
 
 | # | Repository | Stars | Merged | Open |
 |--:|---|--:|--:|--:|
-| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,347 | 1 | 0 |
-| 2 | [LearningCircuit/local-deep-research](#2-learningcircuitlocal-deep-research) | 9,904 | 3 | 7 |
-| 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,706 | 1 | 3 |
+| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,349 | 1 | 0 |
+| 2 | [LearningCircuit/local-deep-research](#2-learningcircuitlocal-deep-research) | 9,910 | 3 | 7 |
+| 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,713 | 2 | 2 |
 | 4 | [AgenticResourceRegistry/AgenticResourceRegistry](#4-agenticresourceregistryagenticresourceregistry) | 4,162 | 0 | 1 |
-| 5 | [DavidVoitenko/proxy-workbench](#5-davidvoitenkoproxy-workbench) | 45 | 3 | 0 |
-| 6 | [Kuldeeep18/gitcompare](#6-kuldeeep18gitcompare) | 35 | 2 | 0 |
-| 7 | [manishtiwari2/system-design-lab](#7-manishtiwari2system-design-lab) | 7 | 9 | 1 |
-| 8 | [ozkanerbatuhan/whisperkey](#8-ozkanerbatuhanwhisperkey) | 7 | 6 | 0 |
-| 9 | [NAMAN-VERMA-02/wirecheck](#9-naman-verma-02wirecheck) | 6 | 3 | 0 |
-| 10 | [chetanr-25/HealthGuard-main](#10-chetanr-25healthguard-main) | 4 | 3 | 0 |
-| 11 | [Mayanknishad9/agentleak](#11-mayanknishad9agentleak) | 4 | 1 | 0 |
-| 12 | [chhavikant03/Civic-Connect](#12-chhavikant03civic-connect) | 3 | 3 | 1 |
+| 5 | [DavidVoitenko/proxy-workbench](#5-davidvoitenkoproxy-workbench) | 46 | 3 | 0 |
+| 6 | [Kuldeeep18/gitcompare](#6-kuldeeep18gitcompare) | 39 | 2 | 0 |
+| 7 | [manishtiwari2/system-design-lab](#7-manishtiwari2system-design-lab) | 10 | 10 | 0 |
+| 8 | [Mayanknishad9/agentleak](#8-mayanknishad9agentleak) | 7 | 1 | 0 |
+| 9 | [NAMAN-VERMA-02/wirecheck](#9-naman-verma-02wirecheck) | 7 | 4 | 0 |
+| 10 | [ozkanerbatuhan/whisperkey](#10-ozkanerbatuhanwhisperkey) | 7 | 6 | 0 |
+| 11 | [chetanr-25/HealthGuard-main](#11-chetanr-25healthguard-main) | 4 | 3 | 0 |
+| 12 | [chhavikant03/Civic-Connect](#12-chhavikant03civic-connect) | 3 | 4 | 0 |
 | 13 | [Code-Social/linkedin-copilot-main](#13-code-sociallinkedin-copilot-main) | 3 | 0 | 0 |
 | 14 | [manishtiwari2/indian-food-clip](#14-manishtiwari2indian-food-clip) | 3 | 6 | 0 |
 | 15 | [alarsio-labs/alarsio-web](#15-alarsio-labsalarsio-web) | 2 | 20 | 0 |
@@ -34,7 +34,7 @@ Star counts and statuses as of 28 December 2026.
 
 ## 1. firstcontributions/first-contributions
 
-**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,347
+**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,349
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ Star counts and statuses as of 28 December 2026.
 
 ## 2. LearningCircuit/local-deep-research
 
-**Repository:** https://github.com/LearningCircuit/local-deep-research · **Stars:** 9,904
+**Repository:** https://github.com/LearningCircuit/local-deep-research · **Stars:** 9,910
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -59,13 +59,13 @@ Star counts and statuses as of 28 December 2026.
 
 ## 3. repowise-dev/repowise
 
-**Repository:** https://github.com/repowise-dev/repowise · **Stars:** 8,706
+**Repository:** https://github.com/repowise-dev/repowise · **Stars:** 8,713
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
+| [#8100](https://github.com/repowise-dev/repowise/pull/8100) | [#8069](https://github.com/repowise-dev/repowise/issues/8069) | Merged | Bug fix | Stops listing related-table reads for a Prisma `create`. |
 | [#8117](https://github.com/repowise-dev/repowise/pull/8117) | [#8070](https://github.com/repowise-dev/repowise/issues/8070) | Merged | Bug fix | Stops Ruby calls on outside constants such as `File.join` from linking to unrelated repo methods. |
 | [#7750](https://github.com/repowise-dev/repowise/pull/7750) | [#7614](https://github.com/repowise-dev/repowise/issues/7614) | Open | Bug fix | Reports why an item left the first-look list when the commit has not moved. |
-| [#8100](https://github.com/repowise-dev/repowise/pull/8100) | [#8069](https://github.com/repowise-dev/repowise/issues/8069) | Open | Bug fix | Stops listing related-table reads for a Prisma `create`. |
 | [#8120](https://github.com/repowise-dev/repowise/pull/8120) | [#8078](https://github.com/repowise-dev/repowise/issues/8078) | Open | Feature | Reads Azure Event Hubs producers and consumers as topic contracts. |
 
 ## 4. AgenticResourceRegistry/AgenticResourceRegistry
@@ -78,7 +78,7 @@ Star counts and statuses as of 28 December 2026.
 
 ## 5. DavidVoitenko/proxy-workbench
 
-**Repository:** https://github.com/DavidVoitenko/proxy-workbench · **Stars:** 45
+**Repository:** https://github.com/DavidVoitenko/proxy-workbench · **Stars:** 46
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ Star counts and statuses as of 28 December 2026.
 
 ## 6. Kuldeeep18/gitcompare
 
-**Repository:** https://github.com/Kuldeeep18/gitcompare · **Stars:** 35
+**Repository:** https://github.com/Kuldeeep18/gitcompare · **Stars:** 39
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -97,7 +97,7 @@ Star counts and statuses as of 28 December 2026.
 
 ## 7. manishtiwari2/system-design-lab
 
-**Repository:** https://github.com/manishtiwari2/system-design-lab · **Stars:** 7
+**Repository:** https://github.com/manishtiwari2/system-design-lab · **Stars:** 10
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -110,9 +110,28 @@ Star counts and statuses as of 28 December 2026.
 | [#52](https://github.com/manishtiwari2/system-design-lab/pull/52) | — | Merged | Docs | Explained when holding callers works in the backpressure chapter. |
 | [#53](https://github.com/manishtiwari2/system-design-lab/pull/53) | [#35](https://github.com/manishtiwari2/system-design-lab/issues/35) | Merged | Feature | Added a job scheduler design that survives scheduler and worker crashes. |
 | [#56](https://github.com/manishtiwari2/system-design-lab/pull/56) | [#28](https://github.com/manishtiwari2/system-design-lab/issues/28) | Merged | Docs | Added an accessibility issue template. |
-| [#59](https://github.com/manishtiwari2/system-design-lab/pull/59) | — | Open | Docs | Verify production claims in Chapter 06 (Message Queue). |
+| [#59](https://github.com/manishtiwari2/system-design-lab/pull/59) | — | Merged | Docs | Verify production claims in Chapter 06 (Message Queue). |
 
-## 8. ozkanerbatuhan/whisperkey
+## 8. Mayanknishad9/agentleak
+
+**Repository:** https://github.com/Mayanknishad9/agentleak · **Stars:** 7
+
+| PR | Issue | Status | Type | Change |
+|---|---|---|---|---|
+| [#14](https://github.com/Mayanknishad9/agentleak/pull/14) | [#1](https://github.com/Mayanknishad9/agentleak/issues/1) | Merged | Feature | Added a detection rule for Discord bot tokens. |
+
+## 9. NAMAN-VERMA-02/wirecheck
+
+**Repository:** https://github.com/NAMAN-VERMA-02/wirecheck · **Stars:** 7
+
+| PR | Issue | Status | Type | Change |
+|---|---|---|---|---|
+| [#286](https://github.com/NAMAN-VERMA-02/wirecheck/pull/286) | [#278](https://github.com/NAMAN-VERMA-02/wirecheck/issues/278) | Merged | Feature | Added `wirecheck uninstall`, which removes only the hooks the tool itself wrote. |
+| [#362](https://github.com/NAMAN-VERMA-02/wirecheck/pull/362) | [#323](https://github.com/NAMAN-VERMA-02/wirecheck/issues/323) | Merged | Feature | Reports standard library modules that are too new for the project's `requires-python`. |
+| [#372](https://github.com/NAMAN-VERMA-02/wirecheck/pull/372) | [#329](https://github.com/NAMAN-VERMA-02/wirecheck/issues/329) | Merged | Feature | Reports Dockerfiles, CI workflows and entry points that still start a removed or renamed file. |
+| [#392](https://github.com/NAMAN-VERMA-02/wirecheck/pull/392) | [#327](https://github.com/NAMAN-VERMA-02/wirecheck/issues/327) | Merged | Other | WC202: report a `with` on a function that lost `@contextmanager`. |
+
+## 10. ozkanerbatuhan/whisperkey
 
 **Repository:** https://github.com/ozkanerbatuhan/whisperkey · **Stars:** 7
 
@@ -125,17 +144,7 @@ Star counts and statuses as of 28 December 2026.
 | [#201](https://github.com/ozkanerbatuhan/whisperkey/pull/201) | [#188](https://github.com/ozkanerbatuhan/whisperkey/issues/188) | Merged | Bug fix | Saving settings no longer interrupts an active dictation. |
 | [#202](https://github.com/ozkanerbatuhan/whisperkey/pull/202) | [#195](https://github.com/ozkanerbatuhan/whisperkey/issues/195) | Merged | Feature | Added a Settings tab to edit the initial prompt and word replacements. |
 
-## 9. NAMAN-VERMA-02/wirecheck
-
-**Repository:** https://github.com/NAMAN-VERMA-02/wirecheck · **Stars:** 6
-
-| PR | Issue | Status | Type | Change |
-|---|---|---|---|---|
-| [#286](https://github.com/NAMAN-VERMA-02/wirecheck/pull/286) | [#278](https://github.com/NAMAN-VERMA-02/wirecheck/issues/278) | Merged | Feature | Added `wirecheck uninstall`, which removes only the hooks the tool itself wrote. |
-| [#362](https://github.com/NAMAN-VERMA-02/wirecheck/pull/362) | [#323](https://github.com/NAMAN-VERMA-02/wirecheck/issues/323) | Merged | Feature | Reports standard library modules that are too new for the project's `requires-python`. |
-| [#372](https://github.com/NAMAN-VERMA-02/wirecheck/pull/372) | [#329](https://github.com/NAMAN-VERMA-02/wirecheck/issues/329) | Merged | Feature | Reports Dockerfiles, CI workflows and entry points that still start a removed or renamed file. |
-
-## 10. chetanr-25/HealthGuard-main
+## 11. chetanr-25/HealthGuard-main
 
 **Repository:** https://github.com/chetanr-25/HealthGuard-main · **Stars:** 4
 
@@ -144,14 +153,6 @@ Star counts and statuses as of 28 December 2026.
 | [#18](https://github.com/chetanr-25/HealthGuard-main/pull/18) | [#11](https://github.com/chetanr-25/HealthGuard-main/issues/11) | Merged | Bug fix | Replaced two keyword lists with one detector so the chat catches emergencies reliably. |
 | [#19](https://github.com/chetanr-25/HealthGuard-main/pull/19) | [#14](https://github.com/chetanr-25/HealthGuard-main/issues/14) | Merged | Bug fix | Saves both blood pressure values and calculates vital sign status. |
 | [#27](https://github.com/chetanr-25/HealthGuard-main/pull/27) | [#22](https://github.com/chetanr-25/HealthGuard-main/issues/22) | Merged | Bug fix | Saves and loads appointments from the database, with loading and error states. |
-
-## 11. Mayanknishad9/agentleak
-
-**Repository:** https://github.com/Mayanknishad9/agentleak · **Stars:** 4
-
-| PR | Issue | Status | Type | Change |
-|---|---|---|---|---|
-| [#14](https://github.com/Mayanknishad9/agentleak/pull/14) | [#1](https://github.com/Mayanknishad9/agentleak/issues/1) | Merged | Feature | Added a detection rule for Discord bot tokens. |
 
 ## 12. chhavikant03/Civic-Connect
 
@@ -162,7 +163,7 @@ Star counts and statuses as of 28 December 2026.
 | [#569](https://github.com/chhavikant03/Civic-Connect/pull/569) | [#558](https://github.com/chhavikant03/Civic-Connect/issues/558) | Merged | Bug fix | Resolved leftover merge conflicts that broke the build on `main`. |
 | [#614](https://github.com/chhavikant03/Civic-Connect/pull/614) | [#570](https://github.com/chhavikant03/Civic-Connect/issues/570) | Merged | Bug fix | Restored upvotes, sound alerts and retention holds that used undefined names. |
 | [#651](https://github.com/chhavikant03/Civic-Connect/pull/651) | [#620](https://github.com/chhavikant03/Civic-Connect/issues/620) | Merged | Bug fix | Fixed Firestore rules that denied dispatch, verify, dispute and other complaint actions. |
-| [#752](https://github.com/chhavikant03/Civic-Connect/pull/752) | [#655](https://github.com/chhavikant03/Civic-Connect/issues/655) | Open | Bug fix | Fixes Firestore rules that deny chat, emergency broadcasts and work orders. |
+| [#752](https://github.com/chhavikant03/Civic-Connect/pull/752) | [#655](https://github.com/chhavikant03/Civic-Connect/issues/655) | Merged | Bug fix | Fixes Firestore rules that deny chat, emergency broadcasts and work orders. |
 
 Issues reported, no pull request yet:
 

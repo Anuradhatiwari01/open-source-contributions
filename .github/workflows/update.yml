@@ -1,0 +1,28 @@
+name: Update contributions
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-contributions
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/update.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Commit if changed
+        run: |
+          git diff --quiet && exit 0
+          # Commit as the repository owner, reusing the identity of the last commit.
+          git config user.name "$(git log -1 --format=%an)"
+          git config user.email "$(git log -1 --format=%ae)"
+          git commit -m "docs: update contributions" CONTRIBUTIONS.md
+          git push

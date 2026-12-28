@@ -1,0 +1,461 @@
+{
+ "pulls": {
+  "firstcontributions/first-contributions": {
+   "117427": [
+    "Docs",
+    "Added my name to the contributors list."
+   ]
+  },
+  "LearningCircuit/local-deep-research": {
+   "11537": [
+    "Bug fix",
+    "Upgrade snapshot comparisons now work with binary SQLite keys and NaN values."
+   ],
+   "11542": [
+    "Bug fix",
+    "Made session key creation safe across workers on filesystems without hard links."
+   ],
+   "11547": [
+    "Bug fix",
+    "Collection listings now show PDFs that are stored in the database."
+   ],
+   "11544": [
+    "Bug fix",
+    "Allows manual PDF download after Auto Research saved only the text."
+   ],
+   "11546": [
+    "Enhancement",
+    "Labels earlier Auto Research reports and drafts by wave in citation exports."
+   ],
+   "11582": [
+    "CI / Tests",
+    "Adds a release job that runs real image OCR and mixed upload tests and rejects skipped cases."
+   ],
+   "11589": [
+    "Feature",
+    "Keeps physical PDF page numbers so a cited passage can name and open its page."
+   ],
+   "11615": [
+    "Feature",
+    "Reports citation numbers in API results that match no source."
+   ],
+   "12017": [
+    "Bug fix",
+    "Loads the embedding model before the configure write, so the write lock is not held during it."
+   ],
+   "12207": [
+    "Bug fix",
+    "Refuses research and follow-up starts when settings cannot be read, instead of using defaults."
+   ]
+  },
+  "repowise-dev/repowise": {
+   "8117": [
+    "Bug fix",
+    "Stops Ruby calls on outside constants such as `File.join` from linking to unrelated repo methods."
+   ],
+   "7750": [
+    "Bug fix",
+    "Reports why an item left the first-look list when the commit has not moved."
+   ],
+   "8100": [
+    "Bug fix",
+    "Stops listing related-table reads for a Prisma `create`."
+   ],
+   "8120": [
+    "Feature",
+    "Reads Azure Event Hubs producers and consumers as topic contracts."
+   ]
+  },
+  "AgenticResourceRegistry/AgenticResourceRegistry": {
+   "2262": [
+    "Tests",
+    "Adds 26 unit tests for the OpenCode adapter."
+   ]
+  },
+  "DavidVoitenko/proxy-workbench": {
+   "213": [
+    "Feature",
+    "Added an example that converts a proxy list into an Xray config."
+   ],
+   "224": [
+    "Feature",
+    "Added an example that prints a proxy list as a Markdown table, leaving out logins."
+   ],
+   "237": [
+    "Feature",
+    "Adds an example that converts a proxy list into a 3proxy config."
+   ]
+  },
+  "Kuldeeep18/gitcompare": {
+   "90": [
+    "Refactor",
+    "Moved the comparison export to strict TypeScript and added success and error feedback."
+   ],
+   "110": [
+    "Feature",
+    "Connected analytics and leaderboard: shareable `?username=` links and Save to Leaderboard."
+   ]
+  },
+  "ozkanerbatuhan/whisperkey": {
+   "187": [
+    "Bug fix",
+    "Detects microphones connected after the app starts."
+   ],
+   "197": [
+    "Enhancement",
+    "Shows first-run Whisper model download progress in the overlay and console."
+   ],
+   "198": [
+    "Bug fix",
+    "Places the recording overlay and tray panel on the correct monitor."
+   ],
+   "200": [
+    "Bug fix",
+    "Moved slow shortcut work, including Paste again, off the keyboard hook."
+   ],
+   "201": [
+    "Bug fix",
+    "Saving settings no longer interrupts an active dictation."
+   ],
+   "202": [
+    "Feature",
+    "Added a Settings tab to edit the initial prompt and word replacements."
+   ]
+  },
+  "manishtiwari2/system-design-lab": {
+   "41": [
+    "Docs",
+    "Restored study plan entries for chapters 27 and 28."
+   ],
+   "42": [
+    "Bug fix",
+    "Raised small text to 14px in three diagrams for readability."
+   ],
+   "44": [
+    "Docs",
+    "Checked the load balancer chapter's production claims against official docs and fixed them."
+   ],
+   "45": [
+    "Feature",
+    "Added a runnable \"nearby drivers\" design using sharding and geohashing."
+   ],
+   "49": [
+    "Feature",
+    "Added a chapter on backpressure and load shedding, with code and a demo."
+   ],
+   "51": [
+    "Feature",
+    "Added a coordination service design: locks and config that survive a leader crash."
+   ],
+   "52": [
+    "Docs",
+    "Explained when holding callers works in the backpressure chapter."
+   ],
+   "53": [
+    "Feature",
+    "Added a job scheduler design that survives scheduler and worker crashes."
+   ],
+   "56": [
+    "Docs",
+    "Added an accessibility issue template."
+   ]
+  },
+  "NAMAN-VERMA-02/wirecheck": {
+   "286": [
+    "Feature",
+    "Added `wirecheck uninstall`, which removes only the hooks the tool itself wrote."
+   ],
+   "362": [
+    "Feature",
+    "Reports standard library modules that are too new for the project's `requires-python`."
+   ],
+   "372": [
+    "Feature",
+    "Reports Dockerfiles, CI workflows and entry points that still start a removed or renamed file."
+   ]
+  },
+  "chetanr-25/HealthGuard-main": {
+   "18": [
+    "Bug fix",
+    "Replaced two keyword lists with one detector so the chat catches emergencies reliably."
+   ],
+   "19": [
+    "Bug fix",
+    "Saves both blood pressure values and calculates vital sign status."
+   ],
+   "27": [
+    "Bug fix",
+    "Saves and loads appointments from the database, with loading and error states."
+   ]
+  },
+  "chhavikant03/Civic-Connect": {
+   "569": [
+    "Bug fix",
+    "Resolved leftover merge conflicts that broke the build on `main`."
+   ],
+   "614": [
+    "Bug fix",
+    "Restored upvotes, sound alerts and retention holds that used undefined names."
+   ],
+   "651": [
+    "Bug fix",
+    "Fixed Firestore rules that denied dispatch, verify, dispute and other complaint actions."
+   ],
+   "752": [
+    "Bug fix",
+    "Fixes Firestore rules that deny chat, emergency broadcasts and work orders."
+   ]
+  },
+  "Mayanknishad9/agentleak": {
+   "14": [
+    "Feature",
+    "Added a detection rule for Discord bot tokens."
+   ]
+  },
+  "alarsio-labs/alarsio-web": {
+   "10": [
+    "Feature",
+    "Added the `audit_log` table and a generic audit trigger."
+   ],
+   "32": [
+    "Feature",
+    "Added audit read access, a rate limit and a retention purge."
+   ],
+   "35": [
+    "Feature",
+    "Built the Daily Reporting database: reports, revisions, photos and review."
+   ],
+   "64": [
+    "Feature",
+    "Added offline sync handlers for daily reports and photos."
+   ],
+   "73": [
+    "CI / Tests",
+    "Added schema checks so CI rejects tables without auditing and row-level security."
+   ],
+   "75": [
+    "Feature",
+    "Added the web screen to review daily reports, flagged ones first."
+   ],
+   "83": [
+    "Feature",
+    "Added owner data export: every table as CSV in one ZIP."
+   ],
+   "104": [
+    "Feature",
+    "Added the phone daily report form with offline drafts."
+   ],
+   "106": [
+    "Feature",
+    "Added report photos on the phone: compress, queue offline and upload."
+   ],
+   "108": [
+    "Tests",
+    "Added one contract test covering all seven sync handlers."
+   ],
+   "110": [
+    "Enhancement",
+    "Pre-fills the report headcount from the day's attendance."
+   ],
+   "113": [
+    "Feature",
+    "Added the owner's overview of every site for one day."
+   ],
+   "115": [
+    "Feature",
+    "Let managers send a report back with a reason and authors resubmit it."
+   ],
+   "117": [
+    "Bug fix",
+    "Sent-back reports no longer show as \"not filed\"."
+   ],
+   "188": [
+    "Chore",
+    "Pointed the download page at the new pilot APK."
+   ],
+   "192": [
+    "Docs",
+    "Added the QA test case spreadsheet."
+   ],
+   "440": [
+    "Feature",
+    "Added daily work targets with percent done, on web and phone."
+   ],
+   "444": [
+    "Bug fix",
+    "A half-typed quantity no longer loses the draft; closed work items still show."
+   ],
+   "445": [
+    "Feature",
+    "Shows sites with no daily report yet on the owner's Today view."
+   ],
+   "446": [
+    "Feature",
+    "Added a queue where the owner reviews every edit and reversal."
+   ]
+  },
+  "manishtiwari2/indian-food-clip": {
+   "11": [
+    "Feature",
+    "Added results for the CNN-from-scratch baseline."
+   ],
+   "12": [
+    "Feature",
+    "Added optional colour jitter to CNN training."
+   ],
+   "13": [
+    "Feature",
+    "Added results for three CNN variant runs."
+   ],
+   "14": [
+    "Feature",
+    "Added CNN training curves and per-class accuracy figures."
+   ],
+   "15": [
+    "Docs",
+    "Wrote the related work and CNN sections of the report."
+   ],
+   "19": [
+    "Bug fix",
+    "Corrected a wrong accuracy range in the results summary."
+   ]
+  },
+  "manishtiwari2/gate-saathi": {
+   "29": [
+    "Feature",
+    "Added the pricing page and Payment table."
+   ],
+   "30": [
+    "Bug fix",
+    "Fixed a database migration that made `prisma migrate dev` fail."
+   ],
+   "31": [
+    "Feature",
+    "Added the checkout API that creates Razorpay orders."
+   ],
+   "32": [
+    "Feature",
+    "Added the Razorpay Checkout popup on the pricing page."
+   ]
+  },
+  "manishtiwari2/agentic-rag-pdf": {
+   "49": [
+    "Docs",
+    "Added a workflow diagram image and linked it from the README."
+   ],
+   "56": [
+    "Feature",
+    "Added a basic guard against prompt injection from uploaded PDFs."
+   ],
+   "132": [
+    "Feature",
+    "Added an optional time limit to the agent loop."
+   ]
+  },
+  "sudheervallandas/predict-then-compile": {
+   "63": [
+    "Feature",
+    "Added an offline CrewAI example that gates tool calls with a policy."
+   ]
+  },
+  "AnandPandey/pocket-projects": {
+   "27": [
+    "Bug fix",
+    "A password of one repeated character now scores 0, with a tip explaining why."
+   ]
+  },
+  "manishtiwari2/exam-seating-allocation": {
+   "2": [
+    "Docs",
+    "Rewrote the README overview and feature list."
+   ],
+   "1": [
+    "Docs",
+    "Fixed heading formatting in the README."
+   ]
+  }
+ },
+ "extra_issue_links": {
+  "manishtiwari2/system-design-lab": {
+   "42": [
+    23
+   ],
+   "44": [
+    26
+   ]
+  },
+  "manishtiwari2/gate-saathi": {
+   "29": [
+    9
+   ],
+   "31": [
+    9
+   ],
+   "32": [
+    9
+   ]
+  },
+  "alarsio-labs/alarsio-web": {
+   "104": [
+    81
+   ],
+   "444": [
+    436
+   ]
+  }
+ },
+ "own_projects": {
+  "AI_Resume_Anayzer": {
+   "1": "Added a README and fixed AI calls on a fresh install.",
+   "2": "Rebuilt the project foundations.",
+   "4": "Built the first end-to-end version.",
+   "6": "Added resume parsing and extraction.",
+   "8": "Added job analysis, matching and scoring.",
+   "10": "Added saving and history.",
+   "12": "Matched job duties to experience by meaning.",
+   "14": "Added LLM enrichment.",
+   "16": "Completed the frontend.",
+   "18": "Hardened the app and prepared deployment.",
+   "19": "Recorded the live deployment.",
+   "20": "Marked the final phase done.",
+   "21": "Rewrote the README.",
+   "41": "Added an accuracy benchmark.",
+   "42": "Handled negation and \"A or B\" choices when reading skills.",
+   "43": "Ignored employer text and reset job sections correctly."
+  },
+  "purachase-prediction-app": {
+   "1": "Rewrote the project overview in the README.",
+   "2": "Fixed the app so it runs from a fresh clone and rewrote the README."
+  }
+ },
+ "commits": {
+  "manishtiwari2/RideFair-estimater": [
+   [
+    "c5441ef",
+    "Feature",
+    "Initial commit."
+   ],
+   [
+    "b932f60",
+    "Docs",
+    "Added a README."
+   ],
+   [
+    "c2e995b",
+    "Chore",
+    "Updated `api.js`."
+   ]
+  ]
+ },
+ "reported_issues": {
+  "Code-Social/linkedin-copilot-main": {
+   "63": "Unit tests fail on `main` because a shared parser import has no file extension."
+  },
+  "chhavikant03/Civic-Connect": {
+   "753": "Field worker dispatch and OTP completion fail with `permission-denied`."
+  },
+  "alarsio-labs/alarsio-web": {
+   "435": "Owner checks for the Today view on live data."
+  }
+ }
+}

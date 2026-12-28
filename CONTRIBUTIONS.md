@@ -2,28 +2,28 @@
 
 **Anuradha Tiwari** · [@Anuradhatiwari01](https://github.com/Anuradhatiwari01)
 
-**84 pull requests** to 19 public repositories owned by others: **69 merged**, 14 open and 1 closed. Two more repositories have direct commits or a bug report.
+**84 pull requests** to 19 public repositories owned by others: **71 merged**, 12 open and 1 closed. Direct commits or bug reports cover 2 more repositories.
 
-Star counts and statuses as of 27 December 2026.
+Star counts and statuses as of 28 December 2026.
 
 ## Contents
 
 | # | Repository | Stars | Merged | Open |
 |--:|---|--:|--:|--:|
-| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,342 | 1 | 0 |
-| 2 | [LearningCircuit/local-deep-research](#2-learningcircuitlocal-deep-research) | 9,900 | 3 | 7 |
-| 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,700 | 1 | 3 |
-| 4 | [AgenticResourceRegistry/AgenticResourceRegistry](#4-agenticresourceregistryagenticresourceregistry) | 4,161 | 0 | 1 |
-| 5 | [DavidVoitenko/proxy-workbench](#5-davidvoitenkoproxy-workbench) | 44 | 2 | 1 |
+| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,346 | 1 | 0 |
+| 2 | [LearningCircuit/local-deep-research](#2-learningcircuitlocal-deep-research) | 9,904 | 3 | 7 |
+| 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,706 | 1 | 3 |
+| 4 | [AgenticResourceRegistry/AgenticResourceRegistry](#4-agenticresourceregistryagenticresourceregistry) | 4,162 | 0 | 1 |
+| 5 | [DavidVoitenko/proxy-workbench](#5-davidvoitenkoproxy-workbench) | 45 | 3 | 0 |
 | 6 | [Kuldeeep18/gitcompare](#6-kuldeeep18gitcompare) | 35 | 2 | 0 |
-| 7 | [ozkanerbatuhan/whisperkey](#7-ozkanerbatuhanwhisperkey) | 7 | 6 | 0 |
-| 8 | [manishtiwari2/system-design-lab](#8-manishtiwari2system-design-lab) | 6 | 9 | 0 |
-| 9 | [NAMAN-VERMA-02/wirecheck](#9-naman-verma-02wirecheck) | 6 | 2 | 1 |
-| 10 | [chetanr-25/HealthGuard-main](#10-chetanr-25healthguard-main) | 3 | 3 | 0 |
-| 11 | [chhavikant03/Civic-Connect](#11-chhavikant03civic-connect) | 3 | 3 | 1 |
-| 12 | [Code-Social/linkedin-copilot-main](#12-code-sociallinkedin-copilot-main) | 3 | 0 | 0 |
-| 13 | [manishtiwari2/indian-food-clip](#13-manishtiwari2indian-food-clip) | 3 | 6 | 0 |
-| 14 | [Mayanknishad9/agentleak](#14-mayanknishad9agentleak) | 3 | 1 | 0 |
+| 7 | [manishtiwari2/system-design-lab](#7-manishtiwari2system-design-lab) | 7 | 9 | 0 |
+| 8 | [ozkanerbatuhan/whisperkey](#8-ozkanerbatuhanwhisperkey) | 7 | 6 | 0 |
+| 9 | [NAMAN-VERMA-02/wirecheck](#9-naman-verma-02wirecheck) | 6 | 3 | 0 |
+| 10 | [chetanr-25/HealthGuard-main](#10-chetanr-25healthguard-main) | 4 | 3 | 0 |
+| 11 | [Mayanknishad9/agentleak](#11-mayanknishad9agentleak) | 4 | 1 | 0 |
+| 12 | [chhavikant03/Civic-Connect](#12-chhavikant03civic-connect) | 3 | 3 | 1 |
+| 13 | [Code-Social/linkedin-copilot-main](#13-code-sociallinkedin-copilot-main) | 3 | 0 | 0 |
+| 14 | [manishtiwari2/indian-food-clip](#14-manishtiwari2indian-food-clip) | 3 | 6 | 0 |
 | 15 | [alarsio-labs/alarsio-web](#15-alarsio-labsalarsio-web) | 2 | 20 | 0 |
 | 16 | [AnandPandey/pocket-projects](#16-anandpandeypocket-projects) | 2 | 1 | 0 |
 | 17 | [manishtiwari2/agentic-rag-pdf](#17-manishtiwari2agentic-rag-pdf) | 1 | 3 | 0 |
@@ -34,7 +34,7 @@ Star counts and statuses as of 27 December 2026.
 
 ## 1. firstcontributions/first-contributions
 
-**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,342
+**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,346
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ Star counts and statuses as of 27 December 2026.
 
 ## 2. LearningCircuit/local-deep-research
 
-**Repository:** https://github.com/LearningCircuit/local-deep-research · **Stars:** 9,900
+**Repository:** https://github.com/LearningCircuit/local-deep-research · **Stars:** 9,904
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -59,7 +59,7 @@ Star counts and statuses as of 27 December 2026.
 
 ## 3. repowise-dev/repowise
 
-**Repository:** https://github.com/repowise-dev/repowise · **Stars:** 8,700
+**Repository:** https://github.com/repowise-dev/repowise · **Stars:** 8,706
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -70,7 +70,7 @@ Star counts and statuses as of 27 December 2026.
 
 ## 4. AgenticResourceRegistry/AgenticResourceRegistry
 
-**Repository:** https://github.com/AgenticResourceRegistry/AgenticResourceRegistry · **Stars:** 4,161
+**Repository:** https://github.com/AgenticResourceRegistry/AgenticResourceRegistry · **Stars:** 4,162
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -78,13 +78,13 @@ Star counts and statuses as of 27 December 2026.
 
 ## 5. DavidVoitenko/proxy-workbench
 
-**Repository:** https://github.com/DavidVoitenko/proxy-workbench · **Stars:** 44
+**Repository:** https://github.com/DavidVoitenko/proxy-workbench · **Stars:** 45
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
 | [#213](https://github.com/DavidVoitenko/proxy-workbench/pull/213) | [#151](https://github.com/DavidVoitenko/proxy-workbench/issues/151) | Merged | Feature | Added an example that converts a proxy list into an Xray config. |
 | [#224](https://github.com/DavidVoitenko/proxy-workbench/pull/224) | [#150](https://github.com/DavidVoitenko/proxy-workbench/issues/150) | Merged | Feature | Added an example that prints a proxy list as a Markdown table, leaving out logins. |
-| [#237](https://github.com/DavidVoitenko/proxy-workbench/pull/237) | [#142](https://github.com/DavidVoitenko/proxy-workbench/issues/142) | Open | Feature | Adds an example that converts a proxy list into a 3proxy config. |
+| [#237](https://github.com/DavidVoitenko/proxy-workbench/pull/237) | [#142](https://github.com/DavidVoitenko/proxy-workbench/issues/142) | Merged | Feature | Adds an example that converts a proxy list into a 3proxy config. |
 
 ## 6. Kuldeeep18/gitcompare
 
@@ -95,22 +95,9 @@ Star counts and statuses as of 27 December 2026.
 | [#90](https://github.com/Kuldeeep18/gitcompare/pull/90) | [#78](https://github.com/Kuldeeep18/gitcompare/issues/78) | Merged | Refactor | Moved the comparison export to strict TypeScript and added success and error feedback. |
 | [#110](https://github.com/Kuldeeep18/gitcompare/pull/110) | [#79](https://github.com/Kuldeeep18/gitcompare/issues/79) | Merged | Feature | Connected analytics and leaderboard: shareable `?username=` links and Save to Leaderboard. |
 
-## 7. ozkanerbatuhan/whisperkey
+## 7. manishtiwari2/system-design-lab
 
-**Repository:** https://github.com/ozkanerbatuhan/whisperkey · **Stars:** 7
-
-| PR | Issue | Status | Type | Change |
-|---|---|---|---|---|
-| [#187](https://github.com/ozkanerbatuhan/whisperkey/pull/187) | [#173](https://github.com/ozkanerbatuhan/whisperkey/issues/173) | Merged | Bug fix | Detects microphones connected after the app starts. |
-| [#197](https://github.com/ozkanerbatuhan/whisperkey/pull/197) | [#172](https://github.com/ozkanerbatuhan/whisperkey/issues/172) | Merged | Enhancement | Shows first-run Whisper model download progress in the overlay and console. |
-| [#198](https://github.com/ozkanerbatuhan/whisperkey/pull/198) | [#193](https://github.com/ozkanerbatuhan/whisperkey/issues/193) | Merged | Bug fix | Places the recording overlay and tray panel on the correct monitor. |
-| [#200](https://github.com/ozkanerbatuhan/whisperkey/pull/200) | [#192](https://github.com/ozkanerbatuhan/whisperkey/issues/192) | Merged | Bug fix | Moved slow shortcut work, including Paste again, off the keyboard hook. |
-| [#201](https://github.com/ozkanerbatuhan/whisperkey/pull/201) | [#188](https://github.com/ozkanerbatuhan/whisperkey/issues/188) | Merged | Bug fix | Saving settings no longer interrupts an active dictation. |
-| [#202](https://github.com/ozkanerbatuhan/whisperkey/pull/202) | [#195](https://github.com/ozkanerbatuhan/whisperkey/issues/195) | Merged | Feature | Added a Settings tab to edit the initial prompt and word replacements. |
-
-## 8. manishtiwari2/system-design-lab
-
-**Repository:** https://github.com/manishtiwari2/system-design-lab · **Stars:** 6
+**Repository:** https://github.com/manishtiwari2/system-design-lab · **Stars:** 7
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -124,6 +111,19 @@ Star counts and statuses as of 27 December 2026.
 | [#53](https://github.com/manishtiwari2/system-design-lab/pull/53) | [#35](https://github.com/manishtiwari2/system-design-lab/issues/35) | Merged | Feature | Added a job scheduler design that survives scheduler and worker crashes. |
 | [#56](https://github.com/manishtiwari2/system-design-lab/pull/56) | [#28](https://github.com/manishtiwari2/system-design-lab/issues/28) | Merged | Docs | Added an accessibility issue template. |
 
+## 8. ozkanerbatuhan/whisperkey
+
+**Repository:** https://github.com/ozkanerbatuhan/whisperkey · **Stars:** 7
+
+| PR | Issue | Status | Type | Change |
+|---|---|---|---|---|
+| [#187](https://github.com/ozkanerbatuhan/whisperkey/pull/187) | [#173](https://github.com/ozkanerbatuhan/whisperkey/issues/173) | Merged | Bug fix | Detects microphones connected after the app starts. |
+| [#197](https://github.com/ozkanerbatuhan/whisperkey/pull/197) | [#172](https://github.com/ozkanerbatuhan/whisperkey/issues/172) | Merged | Enhancement | Shows first-run Whisper model download progress in the overlay and console. |
+| [#198](https://github.com/ozkanerbatuhan/whisperkey/pull/198) | [#193](https://github.com/ozkanerbatuhan/whisperkey/issues/193) | Merged | Bug fix | Places the recording overlay and tray panel on the correct monitor. |
+| [#200](https://github.com/ozkanerbatuhan/whisperkey/pull/200) | [#192](https://github.com/ozkanerbatuhan/whisperkey/issues/192) | Merged | Bug fix | Moved slow shortcut work, including Paste again, off the keyboard hook. |
+| [#201](https://github.com/ozkanerbatuhan/whisperkey/pull/201) | [#188](https://github.com/ozkanerbatuhan/whisperkey/issues/188) | Merged | Bug fix | Saving settings no longer interrupts an active dictation. |
+| [#202](https://github.com/ozkanerbatuhan/whisperkey/pull/202) | [#195](https://github.com/ozkanerbatuhan/whisperkey/issues/195) | Merged | Feature | Added a Settings tab to edit the initial prompt and word replacements. |
+
 ## 9. NAMAN-VERMA-02/wirecheck
 
 **Repository:** https://github.com/NAMAN-VERMA-02/wirecheck · **Stars:** 6
@@ -132,11 +132,11 @@ Star counts and statuses as of 27 December 2026.
 |---|---|---|---|---|
 | [#286](https://github.com/NAMAN-VERMA-02/wirecheck/pull/286) | [#278](https://github.com/NAMAN-VERMA-02/wirecheck/issues/278) | Merged | Feature | Added `wirecheck uninstall`, which removes only the hooks the tool itself wrote. |
 | [#362](https://github.com/NAMAN-VERMA-02/wirecheck/pull/362) | [#323](https://github.com/NAMAN-VERMA-02/wirecheck/issues/323) | Merged | Feature | Reports standard library modules that are too new for the project's `requires-python`. |
-| [#372](https://github.com/NAMAN-VERMA-02/wirecheck/pull/372) | [#329](https://github.com/NAMAN-VERMA-02/wirecheck/issues/329) | Open | Feature | Reports Dockerfiles, CI workflows and entry points that still start a removed or renamed file. |
+| [#372](https://github.com/NAMAN-VERMA-02/wirecheck/pull/372) | [#329](https://github.com/NAMAN-VERMA-02/wirecheck/issues/329) | Merged | Feature | Reports Dockerfiles, CI workflows and entry points that still start a removed or renamed file. |
 
 ## 10. chetanr-25/HealthGuard-main
 
-**Repository:** https://github.com/chetanr-25/HealthGuard-main · **Stars:** 3
+**Repository:** https://github.com/chetanr-25/HealthGuard-main · **Stars:** 4
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -144,7 +144,15 @@ Star counts and statuses as of 27 December 2026.
 | [#19](https://github.com/chetanr-25/HealthGuard-main/pull/19) | [#14](https://github.com/chetanr-25/HealthGuard-main/issues/14) | Merged | Bug fix | Saves both blood pressure values and calculates vital sign status. |
 | [#27](https://github.com/chetanr-25/HealthGuard-main/pull/27) | [#22](https://github.com/chetanr-25/HealthGuard-main/issues/22) | Merged | Bug fix | Saves and loads appointments from the database, with loading and error states. |
 
-## 11. chhavikant03/Civic-Connect
+## 11. Mayanknishad9/agentleak
+
+**Repository:** https://github.com/Mayanknishad9/agentleak · **Stars:** 4
+
+| PR | Issue | Status | Type | Change |
+|---|---|---|---|---|
+| [#14](https://github.com/Mayanknishad9/agentleak/pull/14) | [#1](https://github.com/Mayanknishad9/agentleak/issues/1) | Merged | Feature | Added a detection rule for Discord bot tokens. |
+
+## 12. chhavikant03/Civic-Connect
 
 **Repository:** https://github.com/chhavikant03/Civic-Connect · **Stars:** 3
 
@@ -157,17 +165,21 @@ Star counts and statuses as of 27 December 2026.
 
 Issues reported, no pull request yet:
 
-- [#753](https://github.com/chhavikant03/Civic-Connect/issues/753): Field worker dispatch and OTP completion fail with `permission-denied`.
+| Issue | Status | Report |
+|---|---|---|
+| [#753](https://github.com/chhavikant03/Civic-Connect/issues/753) | Open | Field worker dispatch and OTP completion fail with `permission-denied`. |
 
-## 12. Code-Social/linkedin-copilot-main
+## 13. Code-Social/linkedin-copilot-main
 
 **Repository:** https://github.com/Code-Social/linkedin-copilot-main · **Stars:** 3
 
-| Issue | Status | Type | Report |
-|---|---|---|---|
-| [#63](https://github.com/Code-Social/linkedin-copilot-main/issues/63) | Open | Bug report | Unit tests fail on `main` because a shared parser import has no file extension. |
+Issues reported, no pull request yet:
 
-## 13. manishtiwari2/indian-food-clip
+| Issue | Status | Report |
+|---|---|---|
+| [#63](https://github.com/Code-Social/linkedin-copilot-main/issues/63) | Open | Unit tests fail on `main` because a shared parser import has no file extension. |
+
+## 14. manishtiwari2/indian-food-clip
 
 **Repository:** https://github.com/manishtiwari2/indian-food-clip · **Stars:** 3
 
@@ -179,14 +191,6 @@ Issues reported, no pull request yet:
 | [#14](https://github.com/manishtiwari2/indian-food-clip/pull/14) | — | Merged | Feature | Added CNN training curves and per-class accuracy figures. |
 | [#15](https://github.com/manishtiwari2/indian-food-clip/pull/15) | [#2](https://github.com/manishtiwari2/indian-food-clip/issues/2) | Merged | Docs | Wrote the related work and CNN sections of the report. |
 | [#19](https://github.com/manishtiwari2/indian-food-clip/pull/19) | — | Merged | Bug fix | Corrected a wrong accuracy range in the results summary. |
-
-## 14. Mayanknishad9/agentleak
-
-**Repository:** https://github.com/Mayanknishad9/agentleak · **Stars:** 3
-
-| PR | Issue | Status | Type | Change |
-|---|---|---|---|---|
-| [#14](https://github.com/Mayanknishad9/agentleak/pull/14) | [#1](https://github.com/Mayanknishad9/agentleak/issues/1) | Merged | Feature | Added a detection rule for Discord bot tokens. |
 
 ## 15. alarsio-labs/alarsio-web
 
@@ -217,7 +221,9 @@ Issues reported, no pull request yet:
 
 Issues reported, no pull request yet:
 
-- [#435](https://github.com/alarsio-labs/alarsio-web/issues/435): Owner checks for the Today view on live data.
+| Issue | Status | Report |
+|---|---|---|
+| [#435](https://github.com/alarsio-labs/alarsio-web/issues/435) | Open | Owner checks for the Today view on live data. |
 
 ## 16. AnandPandey/pocket-projects
 

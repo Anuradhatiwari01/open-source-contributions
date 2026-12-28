@@ -26,4 +26,4 @@ Each repository has a numbered section with its URL and star count. Its entries 
 
 ## Accuracy
 
-Statuses and star counts were recorded on 27 December 2026. The linked GitHub pages are the source of truth for their current state.
+The record is refreshed automatically from GitHub and shows the date of its last update. The linked GitHub pages are the source of truth.

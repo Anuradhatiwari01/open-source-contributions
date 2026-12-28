@@ -2,7 +2,7 @@
 
 **Anuradha Tiwari** · [@Anuradhatiwari01](https://github.com/Anuradhatiwari01)
 
-**84 pull requests** to 19 public repositories owned by others: **71 merged**, 12 open and 1 closed. Direct commits or bug reports cover 2 more repositories.
+**85 pull requests** to 19 public repositories owned by others: **71 merged**, 13 open and 1 closed. Direct commits or bug reports cover 2 more repositories.
 
 Star counts and statuses as of 28 December 2026.
 
@@ -10,13 +10,13 @@ Star counts and statuses as of 28 December 2026.
 
 | # | Repository | Stars | Merged | Open |
 |--:|---|--:|--:|--:|
-| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,346 | 1 | 0 |
+| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,347 | 1 | 0 |
 | 2 | [LearningCircuit/local-deep-research](#2-learningcircuitlocal-deep-research) | 9,904 | 3 | 7 |
 | 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,706 | 1 | 3 |
 | 4 | [AgenticResourceRegistry/AgenticResourceRegistry](#4-agenticresourceregistryagenticresourceregistry) | 4,162 | 0 | 1 |
 | 5 | [DavidVoitenko/proxy-workbench](#5-davidvoitenkoproxy-workbench) | 45 | 3 | 0 |
 | 6 | [Kuldeeep18/gitcompare](#6-kuldeeep18gitcompare) | 35 | 2 | 0 |
-| 7 | [manishtiwari2/system-design-lab](#7-manishtiwari2system-design-lab) | 7 | 9 | 0 |
+| 7 | [manishtiwari2/system-design-lab](#7-manishtiwari2system-design-lab) | 7 | 9 | 1 |
 | 8 | [ozkanerbatuhan/whisperkey](#8-ozkanerbatuhanwhisperkey) | 7 | 6 | 0 |
 | 9 | [NAMAN-VERMA-02/wirecheck](#9-naman-verma-02wirecheck) | 6 | 3 | 0 |
 | 10 | [chetanr-25/HealthGuard-main](#10-chetanr-25healthguard-main) | 4 | 3 | 0 |
@@ -34,7 +34,7 @@ Star counts and statuses as of 28 December 2026.
 
 ## 1. firstcontributions/first-contributions
 
-**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,346
+**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,347
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -110,6 +110,7 @@ Star counts and statuses as of 28 December 2026.
 | [#52](https://github.com/manishtiwari2/system-design-lab/pull/52) | — | Merged | Docs | Explained when holding callers works in the backpressure chapter. |
 | [#53](https://github.com/manishtiwari2/system-design-lab/pull/53) | [#35](https://github.com/manishtiwari2/system-design-lab/issues/35) | Merged | Feature | Added a job scheduler design that survives scheduler and worker crashes. |
 | [#56](https://github.com/manishtiwari2/system-design-lab/pull/56) | [#28](https://github.com/manishtiwari2/system-design-lab/issues/28) | Merged | Docs | Added an accessibility issue template. |
+| [#59](https://github.com/manishtiwari2/system-design-lab/pull/59) | — | Open | Docs | Verify production claims in Chapter 06 (Message Queue). |
 
 ## 8. ozkanerbatuhan/whisperkey
 

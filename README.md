@@ -1,29 +1,32 @@
 # Open Source Contributions
 
-A record of my contributions to open source and collaborative software projects, maintained by **Anuradha Tiwari** ([@Anuradhatiwari01](https://github.com/Anuradhatiwari01)).
+**Anuradha Tiwari** · [@Anuradhatiwari01](https://github.com/Anuradhatiwari01)
 
-**[View all contributions →](CONTRIBUTIONS.md)**
+My features, bug fixes, tests and documentation in open source and team projects. Every item links to its source on GitHub.
 
-## Purpose
+### [View the full contribution record →](CONTRIBUTIONS.md)
 
-This repository brings my pull requests, reported issues and commits together in one place, so that each piece of work can be reviewed and verified at its source.
+All repositories, pull requests, issues and descriptions.
 
-## Scope
+## At a glance
 
-- Features, bug fixes, tests, documentation, refactoring and CI work
-- Contributions to public repositories owned by others, with my own projects listed separately
-- Merged, open and closed work, each labelled with its status
+<!-- stats:start -->
+| Pull requests | Merged | Open | Repositories with merged work |
+|:-:|:-:|:-:|:-:|
+| **88** | **75** | **12** | **18** |
 
-## Structure of the record
+Public repositories owned by others, as of 29 December 2026.
+<!-- stats:end -->
 
-Each repository has a numbered section with its URL and star count. Its entries link to the pull request, issue or commit, and describe the change.
+## Featured contributions
 
-| Status | Meaning |
-|---|---|
-| Merged | Accepted into the project |
-| Open | Submitted and not yet merged or closed |
-| Closed, not merged | Closed without being accepted |
+All merged.
 
-## Accuracy
-
-The record is refreshed automatically from GitHub and shows the date of its last update. The linked GitHub pages are the source of truth.
+| Project | Contribution | PR |
+|---|---|---|
+| [local-deep-research](https://github.com/LearningCircuit/local-deep-research)<br>9,000+ stars | Made session key creation safe across workers on filesystems without hard links | [#11542](https://github.com/LearningCircuit/local-deep-research/pull/11542) |
+| [repowise](https://github.com/repowise-dev/repowise)<br>8,000+ stars | Stopped Ruby calls on outside constants from linking to unrelated methods | [#8117](https://github.com/repowise-dev/repowise/pull/8117) |
+| [alarsio-web](https://github.com/alarsio-labs/alarsio-web) | Added offline sync for daily reports and photos | [#64](https://github.com/alarsio-labs/alarsio-web/pull/64) |
+| [whisperkey](https://github.com/ozkanerbatuhan/whisperkey) | Detected microphones connected after the app starts | [#187](https://github.com/ozkanerbatuhan/whisperkey/pull/187) |
+| [HealthGuard](https://github.com/chetanr-25/HealthGuard-main) | Replaced two keyword lists with one emergency detector for the health chat | [#18](https://github.com/chetanr-25/HealthGuard-main/pull/18) |
+| [wirecheck](https://github.com/NAMAN-VERMA-02/wirecheck) | Built `wirecheck uninstall`, which removes only the hooks the tool wrote | [#286](https://github.com/NAMAN-VERMA-02/wirecheck/pull/286) |

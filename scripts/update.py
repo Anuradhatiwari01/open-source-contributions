@@ -1,4 +1,4 @@
-"""Rebuild CONTRIBUTIONS.md from GitHub. Needs the `gh` CLI with GH_TOKEN or a login."""
+"""Rebuild CONTRIBUTIONS.md and the README statistics from GitHub. Needs the `gh` CLI with GH_TOKEN or a login."""
 import collections
 import datetime
 import json
@@ -11,6 +11,7 @@ USER = "Anuradhatiwari01"
 AUTHOR = "Anuradha Tiwari"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOC = ROOT / "CONTRIBUTIONS.md"
+README = ROOT / "README.md"
 DATE_LINE = r"Star counts and statuses as of (\d+ \w+ \d{4})\."
 KINDS = {"fix": "Bug fix", "feat": "Feature", "docs": "Docs", "test": "Tests",
          "refactor": "Refactor", "ci": "CI / Tests", "chore": "Chore"}
@@ -118,6 +119,16 @@ def plural(count, word):
     return f"{count} {word}" if count == 1 else f"{count} {word}s"
 
 
+def stats_table(external, today):
+    """The "At a glance" table in the README."""
+    total = collections.Counter(status(p) for v in external.values() for p in v)
+    merged_in = sum(any(status(p) == "Merged" for p in v) for v in external.values())
+    return ("| Pull requests | Merged | Open | Repositories with merged work |\n"
+            "|:-:|:-:|:-:|:-:|\n"
+            f"| **{sum(total.values())}** | **{total['Merged']}** | **{total['Open']}** | **{merged_in}** |\n\n"
+            f"Public repositories owned by others, as of {today.day} {today:%B %Y}.\n")
+
+
 def render(notes, today):
     by_repo = collections.defaultdict(list)
     for p in fetch_pulls():
@@ -176,7 +187,7 @@ def render(notes, today):
         for p in sorted(listed, key=lambda p: p["number"]):
             out.append(f"| {number_link(repo, 'pull', p['number'])} | {issue_links(repo, p, notes)} "
                        f"| {status(p)} | {texts[str(p['number'])]} |")
-    return "\n".join(out) + "\n"
+    return "\n".join(out) + "\n", stats_table(external, today)
 
 
 def without_stars(text):
@@ -203,13 +214,16 @@ def main():
     notes = json.loads((ROOT / "data" / "notes.json").read_text(encoding="utf-8"))
     today = datetime.datetime.now(datetime.timezone.utc).date()
     old = DOC.read_text(encoding="utf-8") if DOC.exists() else ""
-    new = render(notes, today)
+    new, stats = render(notes, today)
     # A large drop means GitHub returned partial data; never wipe the record with it.
     if len(pull_links(new)) < 0.9 * len(pull_links(old)):
         sys.exit(f"Only {len(pull_links(new))} of {len(pull_links(old))} pull requests found; not updating.")
     if should_write(old, new, today):
         DOC.write_text(new, encoding="utf-8", newline="\n")
-        print("CONTRIBUTIONS.md updated")
+        readme = re.sub(r"(?s)(<!-- stats:start -->\n).*?(<!-- stats:end -->)",
+                        lambda m: m[1] + stats + m[2], README.read_text(encoding="utf-8"))
+        README.write_text(readme, encoding="utf-8", newline="\n")
+        print("Record and statistics updated")
     else:
         print("No changes")
 

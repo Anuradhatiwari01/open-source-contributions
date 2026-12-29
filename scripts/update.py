@@ -123,10 +123,10 @@ def stats_table(external, today):
     """The "At a glance" table in the README."""
     total = collections.Counter(status(p) for v in external.values() for p in v)
     merged_in = sum(any(status(p) == "Merged" for p in v) for v in external.values())
-    return ("| Pull requests | Merged | Open | Repositories with merged work |\n"
+    return ("| PRs | Merged | Open | Repos |\n"
             "|:-:|:-:|:-:|:-:|\n"
             f"| **{sum(total.values())}** | **{total['Merged']}** | **{total['Open']}** | **{merged_in}** |\n\n"
-            f"Public repositories owned by others, as of {today.day} {today:%B %Y}.\n")
+            f"Public repositories owned by others; Repos counts those with merged work. As of {today.day} {today:%B %Y}.\n")
 
 
 def render(notes, today):

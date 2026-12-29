@@ -10,14 +10,14 @@ Star counts and statuses as of 29 December 2026.
 
 | # | Repository | Stars | Merged | Open |
 |--:|---|--:|--:|--:|
-| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,357 | 1 | 0 |
-| 2 | [LearningCircuit/local-deep-research](#2-learningcircuitlocal-deep-research) | 9,914 | 3 | 7 |
-| 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,715 | 2 | 2 |
+| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,370 | 1 | 0 |
+| 2 | [LearningCircuit/local-deep-research](#2-learningcircuitlocal-deep-research) | 9,916 | 3 | 7 |
+| 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,716 | 2 | 2 |
 | 4 | [AgenticResourceRegistry/AgenticResourceRegistry](#4-agenticresourceregistryagenticresourceregistry) | 4,162 | 0 | 1 |
-| 5 | [DavidVoitenko/proxy-workbench](#5-davidvoitenkoproxy-workbench) | 47 | 3 | 0 |
-| 6 | [Kuldeeep18/gitcompare](#6-kuldeeep18gitcompare) | 43 | 2 | 0 |
-| 7 | [manishtiwari2/system-design-lab](#7-manishtiwari2system-design-lab) | 10 | 10 | 0 |
-| 8 | [Mayanknishad9/agentleak](#8-mayanknishad9agentleak) | 8 | 1 | 0 |
+| 5 | [Kuldeeep18/gitcompare](#5-kuldeeep18gitcompare) | 52 | 2 | 0 |
+| 6 | [DavidVoitenko/proxy-workbench](#6-davidvoitenkoproxy-workbench) | 50 | 3 | 0 |
+| 7 | [manishtiwari2/system-design-lab](#7-manishtiwari2system-design-lab) | 15 | 10 | 0 |
+| 8 | [Mayanknishad9/agentleak](#8-mayanknishad9agentleak) | 14 | 1 | 0 |
 | 9 | [NAMAN-VERMA-02/wirecheck](#9-naman-verma-02wirecheck) | 8 | 4 | 0 |
 | 10 | [ozkanerbatuhan/whisperkey](#10-ozkanerbatuhanwhisperkey) | 8 | 6 | 0 |
 | 11 | [chetanr-25/HealthGuard-main](#11-chetanr-25healthguard-main) | 4 | 3 | 0 |
@@ -34,7 +34,7 @@ Star counts and statuses as of 29 December 2026.
 
 ## 1. firstcontributions/first-contributions
 
-**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,357
+**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,370
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ Star counts and statuses as of 29 December 2026.
 
 ## 2. LearningCircuit/local-deep-research
 
-**Repository:** https://github.com/LearningCircuit/local-deep-research · **Stars:** 9,914
+**Repository:** https://github.com/LearningCircuit/local-deep-research · **Stars:** 9,916
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -59,7 +59,7 @@ Star counts and statuses as of 29 December 2026.
 
 ## 3. repowise-dev/repowise
 
-**Repository:** https://github.com/repowise-dev/repowise · **Stars:** 8,715
+**Repository:** https://github.com/repowise-dev/repowise · **Stars:** 8,716
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -76,9 +76,18 @@ Star counts and statuses as of 29 December 2026.
 |---|---|---|---|---|
 | [#2262](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/pull/2262) | [#2082](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2082) | Open | Tests | Adds 26 unit tests for the OpenCode adapter. |
 
-## 5. DavidVoitenko/proxy-workbench
+## 5. Kuldeeep18/gitcompare
 
-**Repository:** https://github.com/DavidVoitenko/proxy-workbench · **Stars:** 47
+**Repository:** https://github.com/Kuldeeep18/gitcompare · **Stars:** 52
+
+| PR | Issue | Status | Type | Change |
+|---|---|---|---|---|
+| [#90](https://github.com/Kuldeeep18/gitcompare/pull/90) | [#78](https://github.com/Kuldeeep18/gitcompare/issues/78) | Merged | Refactor | Moved the comparison export to strict TypeScript and added success and error feedback. |
+| [#110](https://github.com/Kuldeeep18/gitcompare/pull/110) | [#79](https://github.com/Kuldeeep18/gitcompare/issues/79) | Merged | Feature | Connected analytics and leaderboard: shareable `?username=` links and Save to Leaderboard. |
+
+## 6. DavidVoitenko/proxy-workbench
+
+**Repository:** https://github.com/DavidVoitenko/proxy-workbench · **Stars:** 50
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -86,18 +95,9 @@ Star counts and statuses as of 29 December 2026.
 | [#224](https://github.com/DavidVoitenko/proxy-workbench/pull/224) | [#150](https://github.com/DavidVoitenko/proxy-workbench/issues/150) | Merged | Feature | Added an example that prints a proxy list as a Markdown table, leaving out logins. |
 | [#237](https://github.com/DavidVoitenko/proxy-workbench/pull/237) | [#142](https://github.com/DavidVoitenko/proxy-workbench/issues/142) | Merged | Feature | Adds an example that converts a proxy list into a 3proxy config. |
 
-## 6. Kuldeeep18/gitcompare
-
-**Repository:** https://github.com/Kuldeeep18/gitcompare · **Stars:** 43
-
-| PR | Issue | Status | Type | Change |
-|---|---|---|---|---|
-| [#90](https://github.com/Kuldeeep18/gitcompare/pull/90) | [#78](https://github.com/Kuldeeep18/gitcompare/issues/78) | Merged | Refactor | Moved the comparison export to strict TypeScript and added success and error feedback. |
-| [#110](https://github.com/Kuldeeep18/gitcompare/pull/110) | [#79](https://github.com/Kuldeeep18/gitcompare/issues/79) | Merged | Feature | Connected analytics and leaderboard: shareable `?username=` links and Save to Leaderboard. |
-
 ## 7. manishtiwari2/system-design-lab
 
-**Repository:** https://github.com/manishtiwari2/system-design-lab · **Stars:** 10
+**Repository:** https://github.com/manishtiwari2/system-design-lab · **Stars:** 15
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -114,7 +114,7 @@ Star counts and statuses as of 29 December 2026.
 
 ## 8. Mayanknishad9/agentleak
 
-**Repository:** https://github.com/Mayanknishad9/agentleak · **Stars:** 8
+**Repository:** https://github.com/Mayanknishad9/agentleak · **Stars:** 14
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|

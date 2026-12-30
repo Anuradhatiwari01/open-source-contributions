@@ -2,24 +2,24 @@
 
 **Anuradha Tiwari** · [@Anuradhatiwari01](https://github.com/Anuradhatiwari01)
 
-**88 pull requests** to 21 public repositories owned by others: **75 merged**, 12 open and 1 closed. Direct commits or bug reports cover 1 more repository.
+**89 pull requests** to 21 public repositories owned by others: **77 merged**, 11 open and 1 closed. Direct commits or bug reports cover 1 more repository.
 
-Star counts and statuses as of 29 December 2026.
+Star counts and statuses as of 30 December 2026.
 
 ## Contents
 
 | # | Repository | Stars | Merged | Open |
 |--:|---|--:|--:|--:|
-| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,373 | 1 | 0 |
-| 2 | [LearningCircuit/local-deep-research](#2-learningcircuitlocal-deep-research) | 9,917 | 3 | 7 |
-| 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,717 | 2 | 2 |
-| 4 | [AgenticResourceRegistry/AgenticResourceRegistry](#4-agenticresourceregistryagenticresourceregistry) | 4,162 | 0 | 1 |
-| 5 | [Kuldeeep18/gitcompare](#5-kuldeeep18gitcompare) | 52 | 2 | 0 |
-| 6 | [DavidVoitenko/proxy-workbench](#6-davidvoitenkoproxy-workbench) | 50 | 3 | 0 |
-| 7 | [priyanshiy1312-ui/Sprout](#7-priyanshiy1312-uisprout) | 23 | 0 | 1 |
-| 8 | [manishtiwari2/system-design-lab](#8-manishtiwari2system-design-lab) | 16 | 10 | 0 |
-| 9 | [Mayanknishad9/agentleak](#9-mayanknishad9agentleak) | 16 | 1 | 0 |
-| 10 | [NAMAN-VERMA-02/wirecheck](#10-naman-verma-02wirecheck) | 8 | 4 | 0 |
+| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,391 | 1 | 0 |
+| 2 | [LearningCircuit/local-deep-research](#2-learningcircuitlocal-deep-research) | 9,924 | 3 | 7 |
+| 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,722 | 2 | 2 |
+| 4 | [AgenticResourceRegistry/AgenticResourceRegistry](#4-agenticresourceregistryagenticresourceregistry) | 4,164 | 0 | 1 |
+| 5 | [Kuldeeep18/gitcompare](#5-kuldeeep18gitcompare) | 54 | 2 | 0 |
+| 6 | [DavidVoitenko/proxy-workbench](#6-davidvoitenkoproxy-workbench) | 53 | 3 | 0 |
+| 7 | [priyanshiy1312-ui/Sprout](#7-priyanshiy1312-uisprout) | 25 | 1 | 0 |
+| 8 | [manishtiwari2/system-design-lab](#8-manishtiwari2system-design-lab) | 19 | 10 | 0 |
+| 9 | [Mayanknishad9/agentleak](#9-mayanknishad9agentleak) | 19 | 1 | 0 |
+| 10 | [NAMAN-VERMA-02/wirecheck](#10-naman-verma-02wirecheck) | 12 | 5 | 0 |
 | 11 | [ozkanerbatuhan/whisperkey](#11-ozkanerbatuhanwhisperkey) | 8 | 6 | 0 |
 | 12 | [chetanr-25/HealthGuard-main](#12-chetanr-25healthguard-main) | 4 | 3 | 0 |
 | 13 | [chhavikant03/Civic-Connect](#13-chhavikant03civic-connect) | 3 | 4 | 0 |
@@ -35,7 +35,7 @@ Star counts and statuses as of 29 December 2026.
 
 ## 1. firstcontributions/first-contributions
 
-**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,373
+**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,391
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ Star counts and statuses as of 29 December 2026.
 
 ## 2. LearningCircuit/local-deep-research
 
-**Repository:** https://github.com/LearningCircuit/local-deep-research · **Stars:** 9,917
+**Repository:** https://github.com/LearningCircuit/local-deep-research · **Stars:** 9,924
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -60,7 +60,7 @@ Star counts and statuses as of 29 December 2026.
 
 ## 3. repowise-dev/repowise
 
-**Repository:** https://github.com/repowise-dev/repowise · **Stars:** 8,717
+**Repository:** https://github.com/repowise-dev/repowise · **Stars:** 8,722
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -71,7 +71,7 @@ Star counts and statuses as of 29 December 2026.
 
 ## 4. AgenticResourceRegistry/AgenticResourceRegistry
 
-**Repository:** https://github.com/AgenticResourceRegistry/AgenticResourceRegistry · **Stars:** 4,162
+**Repository:** https://github.com/AgenticResourceRegistry/AgenticResourceRegistry · **Stars:** 4,164
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -79,7 +79,7 @@ Star counts and statuses as of 29 December 2026.
 
 ## 5. Kuldeeep18/gitcompare
 
-**Repository:** https://github.com/Kuldeeep18/gitcompare · **Stars:** 52
+**Repository:** https://github.com/Kuldeeep18/gitcompare · **Stars:** 54
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ Star counts and statuses as of 29 December 2026.
 
 ## 6. DavidVoitenko/proxy-workbench
 
-**Repository:** https://github.com/DavidVoitenko/proxy-workbench · **Stars:** 50
+**Repository:** https://github.com/DavidVoitenko/proxy-workbench · **Stars:** 53
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -98,15 +98,15 @@ Star counts and statuses as of 29 December 2026.
 
 ## 7. priyanshiy1312-ui/Sprout
 
-**Repository:** https://github.com/priyanshiy1312-ui/Sprout · **Stars:** 23
+**Repository:** https://github.com/priyanshiy1312-ui/Sprout · **Stars:** 25
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
-| [#61](https://github.com/priyanshiy1312-ui/Sprout/pull/61) | [#30](https://github.com/priyanshiy1312-ui/Sprout/issues/30) | Open | Feature | Add optional multi-device sync with Supabase. |
+| [#61](https://github.com/priyanshiy1312-ui/Sprout/pull/61) | [#30](https://github.com/priyanshiy1312-ui/Sprout/issues/30) | Merged | Feature | Add optional multi-device sync with Supabase. |
 
 ## 8. manishtiwari2/system-design-lab
 
-**Repository:** https://github.com/manishtiwari2/system-design-lab · **Stars:** 16
+**Repository:** https://github.com/manishtiwari2/system-design-lab · **Stars:** 19
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -123,7 +123,7 @@ Star counts and statuses as of 29 December 2026.
 
 ## 9. Mayanknishad9/agentleak
 
-**Repository:** https://github.com/Mayanknishad9/agentleak · **Stars:** 16
+**Repository:** https://github.com/Mayanknishad9/agentleak · **Stars:** 19
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -131,7 +131,7 @@ Star counts and statuses as of 29 December 2026.
 
 ## 10. NAMAN-VERMA-02/wirecheck
 
-**Repository:** https://github.com/NAMAN-VERMA-02/wirecheck · **Stars:** 8
+**Repository:** https://github.com/NAMAN-VERMA-02/wirecheck · **Stars:** 12
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -139,6 +139,7 @@ Star counts and statuses as of 29 December 2026.
 | [#362](https://github.com/NAMAN-VERMA-02/wirecheck/pull/362) | [#323](https://github.com/NAMAN-VERMA-02/wirecheck/issues/323) | Merged | Feature | Reports standard library modules that are too new for the project's `requires-python`. |
 | [#372](https://github.com/NAMAN-VERMA-02/wirecheck/pull/372) | [#329](https://github.com/NAMAN-VERMA-02/wirecheck/issues/329) | Merged | Feature | Reports Dockerfiles, CI workflows and entry points that still start a removed or renamed file. |
 | [#392](https://github.com/NAMAN-VERMA-02/wirecheck/pull/392) | [#327](https://github.com/NAMAN-VERMA-02/wirecheck/issues/327) | Merged | Other | WC202: report a `with` on a function that lost `@contextmanager`. |
+| [#496](https://github.com/NAMAN-VERMA-02/wirecheck/pull/496) | [#435](https://github.com/NAMAN-VERMA-02/wirecheck/issues/435) | Merged | Other | WC201: report a Flask route whose path and function disagree. |
 
 ## 11. ozkanerbatuhan/whisperkey
 

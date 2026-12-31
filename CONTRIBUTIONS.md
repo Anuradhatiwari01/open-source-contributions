@@ -2,7 +2,7 @@
 
 **Anuradha Tiwari** · [@Anuradhatiwari01](https://github.com/Anuradhatiwari01)
 
-**90 pull requests** to 21 public repositories owned by others: **77 merged**, 12 open and 1 closed. Direct commits or bug reports cover 1 more repository.
+**92 pull requests** to 22 public repositories owned by others: **78 merged**, 13 open and 1 closed. Direct commits or bug reports cover 1 more repository.
 
 Star counts and statuses as of 31 December 2026.
 
@@ -10,32 +10,33 @@ Star counts and statuses as of 31 December 2026.
 
 | # | Repository | Stars | Merged | Open |
 |--:|---|--:|--:|--:|
-| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,394 | 1 | 0 |
+| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,401 | 1 | 0 |
 | 2 | [LearningCircuit/local-deep-research](#2-learningcircuitlocal-deep-research) | 9,927 | 3 | 7 |
-| 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,724 | 2 | 2 |
-| 4 | [AgenticResourceRegistry/AgenticResourceRegistry](#4-agenticresourceregistryagenticresourceregistry) | 4,164 | 0 | 1 |
-| 5 | [DavidVoitenko/proxy-workbench](#5-davidvoitenkoproxy-workbench) | 54 | 3 | 0 |
-| 6 | [Kuldeeep18/gitcompare](#6-kuldeeep18gitcompare) | 54 | 2 | 0 |
+| 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,728 | 2 | 2 |
+| 4 | [AgenticResourceRegistry/AgenticResourceRegistry](#4-agenticresourceregistryagenticresourceregistry) | 4,165 | 0 | 1 |
+| 5 | [Kuldeeep18/gitcompare](#5-kuldeeep18gitcompare) | 57 | 2 | 0 |
+| 6 | [DavidVoitenko/proxy-workbench](#6-davidvoitenkoproxy-workbench) | 55 | 3 | 0 |
 | 7 | [priyanshiy1312-ui/Sprout](#7-priyanshiy1312-uisprout) | 25 | 1 | 0 |
-| 8 | [Mayanknishad9/agentleak](#8-mayanknishad9agentleak) | 20 | 1 | 0 |
-| 9 | [manishtiwari2/system-design-lab](#9-manishtiwari2system-design-lab) | 19 | 10 | 0 |
-| 10 | [NAMAN-VERMA-02/wirecheck](#10-naman-verma-02wirecheck) | 12 | 5 | 0 |
-| 11 | [ozkanerbatuhan/whisperkey](#11-ozkanerbatuhanwhisperkey) | 8 | 6 | 0 |
-| 12 | [chetanr-25/HealthGuard-main](#12-chetanr-25healthguard-main) | 5 | 3 | 0 |
-| 13 | [chhavikant03/Civic-Connect](#13-chhavikant03civic-connect) | 3 | 4 | 0 |
-| 14 | [Code-Social/linkedin-copilot-main](#14-code-sociallinkedin-copilot-main) | 3 | 0 | 1 |
-| 15 | [manishtiwari2/indian-food-clip](#15-manishtiwari2indian-food-clip) | 3 | 6 | 0 |
-| 16 | [alarsio-labs/alarsio-web](#16-alarsio-labsalarsio-web) | 2 | 20 | 0 |
-| 17 | [AnandPandey/pocket-projects](#17-anandpandeypocket-projects) | 2 | 1 | 0 |
-| 18 | [sudheervallandas/predict-then-compile](#18-sudheervallandaspredict-then-compile) | 2 | 1 | 0 |
-| 19 | [manishtiwari2/agentic-rag-pdf](#19-manishtiwari2agentic-rag-pdf) | 1 | 3 | 0 |
-| 20 | [manishtiwari2/exam-seating-allocation](#20-manishtiwari2exam-seating-allocation) | 1 | 1 | 0 |
-| 21 | [manishtiwari2/gate-saathi](#21-manishtiwari2gate-saathi) | 1 | 4 | 1 |
-| 22 | [manishtiwari2/RideFair-estimater](#22-manishtiwari2ridefair-estimater) | 0 | 0 | 0 |
+| 8 | [Mayanknishad9/agentleak](#8-mayanknishad9agentleak) | 22 | 1 | 0 |
+| 9 | [manishtiwari2/system-design-lab](#9-manishtiwari2system-design-lab) | 20 | 10 | 0 |
+| 10 | [ShashankS1011/Annapurna](#10-shashanks1011annapurna) | 16 | 0 | 1 |
+| 11 | [NAMAN-VERMA-02/wirecheck](#11-naman-verma-02wirecheck) | 12 | 6 | 0 |
+| 12 | [ozkanerbatuhan/whisperkey](#12-ozkanerbatuhanwhisperkey) | 8 | 6 | 0 |
+| 13 | [chetanr-25/HealthGuard-main](#13-chetanr-25healthguard-main) | 6 | 3 | 0 |
+| 14 | [chhavikant03/Civic-Connect](#14-chhavikant03civic-connect) | 3 | 4 | 0 |
+| 15 | [Code-Social/linkedin-copilot-main](#15-code-sociallinkedin-copilot-main) | 3 | 0 | 1 |
+| 16 | [manishtiwari2/indian-food-clip](#16-manishtiwari2indian-food-clip) | 3 | 6 | 0 |
+| 17 | [alarsio-labs/alarsio-web](#17-alarsio-labsalarsio-web) | 2 | 20 | 0 |
+| 18 | [AnandPandey/pocket-projects](#18-anandpandeypocket-projects) | 2 | 1 | 0 |
+| 19 | [sudheervallandas/predict-then-compile](#19-sudheervallandaspredict-then-compile) | 2 | 1 | 0 |
+| 20 | [manishtiwari2/agentic-rag-pdf](#20-manishtiwari2agentic-rag-pdf) | 1 | 3 | 0 |
+| 21 | [manishtiwari2/exam-seating-allocation](#21-manishtiwari2exam-seating-allocation) | 1 | 1 | 0 |
+| 22 | [manishtiwari2/gate-saathi](#22-manishtiwari2gate-saathi) | 1 | 4 | 1 |
+| 23 | [manishtiwari2/RideFair-estimater](#23-manishtiwari2ridefair-estimater) | 0 | 0 | 0 |
 
 ## 1. firstcontributions/first-contributions
 
-**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,394
+**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,401
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -60,7 +61,7 @@ Star counts and statuses as of 31 December 2026.
 
 ## 3. repowise-dev/repowise
 
-**Repository:** https://github.com/repowise-dev/repowise · **Stars:** 8,724
+**Repository:** https://github.com/repowise-dev/repowise · **Stars:** 8,728
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -71,30 +72,30 @@ Star counts and statuses as of 31 December 2026.
 
 ## 4. AgenticResourceRegistry/AgenticResourceRegistry
 
-**Repository:** https://github.com/AgenticResourceRegistry/AgenticResourceRegistry · **Stars:** 4,164
+**Repository:** https://github.com/AgenticResourceRegistry/AgenticResourceRegistry · **Stars:** 4,165
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
 | [#2262](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/pull/2262) | [#2082](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2082) | Open | Tests | Adds 26 unit tests for the OpenCode adapter. |
 
-## 5. DavidVoitenko/proxy-workbench
+## 5. Kuldeeep18/gitcompare
 
-**Repository:** https://github.com/DavidVoitenko/proxy-workbench · **Stars:** 54
+**Repository:** https://github.com/Kuldeeep18/gitcompare · **Stars:** 57
+
+| PR | Issue | Status | Type | Change |
+|---|---|---|---|---|
+| [#90](https://github.com/Kuldeeep18/gitcompare/pull/90) | [#78](https://github.com/Kuldeeep18/gitcompare/issues/78) | Merged | Refactor | Moved the comparison export to strict TypeScript and added success and error feedback. |
+| [#110](https://github.com/Kuldeeep18/gitcompare/pull/110) | [#79](https://github.com/Kuldeeep18/gitcompare/issues/79) | Merged | Feature | Connected analytics and leaderboard: shareable `?username=` links and Save to Leaderboard. |
+
+## 6. DavidVoitenko/proxy-workbench
+
+**Repository:** https://github.com/DavidVoitenko/proxy-workbench · **Stars:** 55
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
 | [#213](https://github.com/DavidVoitenko/proxy-workbench/pull/213) | [#151](https://github.com/DavidVoitenko/proxy-workbench/issues/151) | Merged | Feature | Added an example that converts a proxy list into an Xray config. |
 | [#224](https://github.com/DavidVoitenko/proxy-workbench/pull/224) | [#150](https://github.com/DavidVoitenko/proxy-workbench/issues/150) | Merged | Feature | Added an example that prints a proxy list as a Markdown table, leaving out logins. |
 | [#237](https://github.com/DavidVoitenko/proxy-workbench/pull/237) | [#142](https://github.com/DavidVoitenko/proxy-workbench/issues/142) | Merged | Feature | Adds an example that converts a proxy list into a 3proxy config. |
-
-## 6. Kuldeeep18/gitcompare
-
-**Repository:** https://github.com/Kuldeeep18/gitcompare · **Stars:** 54
-
-| PR | Issue | Status | Type | Change |
-|---|---|---|---|---|
-| [#90](https://github.com/Kuldeeep18/gitcompare/pull/90) | [#78](https://github.com/Kuldeeep18/gitcompare/issues/78) | Merged | Refactor | Moved the comparison export to strict TypeScript and added success and error feedback. |
-| [#110](https://github.com/Kuldeeep18/gitcompare/pull/110) | [#79](https://github.com/Kuldeeep18/gitcompare/issues/79) | Merged | Feature | Connected analytics and leaderboard: shareable `?username=` links and Save to Leaderboard. |
 
 ## 7. priyanshiy1312-ui/Sprout
 
@@ -106,7 +107,7 @@ Star counts and statuses as of 31 December 2026.
 
 ## 8. Mayanknishad9/agentleak
 
-**Repository:** https://github.com/Mayanknishad9/agentleak · **Stars:** 20
+**Repository:** https://github.com/Mayanknishad9/agentleak · **Stars:** 22
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -114,7 +115,7 @@ Star counts and statuses as of 31 December 2026.
 
 ## 9. manishtiwari2/system-design-lab
 
-**Repository:** https://github.com/manishtiwari2/system-design-lab · **Stars:** 19
+**Repository:** https://github.com/manishtiwari2/system-design-lab · **Stars:** 20
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -129,7 +130,15 @@ Star counts and statuses as of 31 December 2026.
 | [#56](https://github.com/manishtiwari2/system-design-lab/pull/56) | [#28](https://github.com/manishtiwari2/system-design-lab/issues/28) | Merged | Docs | Added an accessibility issue template. |
 | [#59](https://github.com/manishtiwari2/system-design-lab/pull/59) | — | Merged | Docs | Verify production claims in Chapter 06 (Message Queue). |
 
-## 10. NAMAN-VERMA-02/wirecheck
+## 10. ShashankS1011/Annapurna
+
+**Repository:** https://github.com/ShashankS1011/Annapurna · **Stars:** 16
+
+| PR | Issue | Status | Type | Change |
+|---|---|---|---|---|
+| [#488](https://github.com/ShashankS1011/Annapurna/pull/488) | [#214](https://github.com/ShashankS1011/Annapurna/issues/214) | Open | Tests | Cover label copying on recipe duplicate. |
+
+## 11. NAMAN-VERMA-02/wirecheck
 
 **Repository:** https://github.com/NAMAN-VERMA-02/wirecheck · **Stars:** 12
 
@@ -140,8 +149,9 @@ Star counts and statuses as of 31 December 2026.
 | [#372](https://github.com/NAMAN-VERMA-02/wirecheck/pull/372) | [#329](https://github.com/NAMAN-VERMA-02/wirecheck/issues/329) | Merged | Feature | Reports Dockerfiles, CI workflows and entry points that still start a removed or renamed file. |
 | [#392](https://github.com/NAMAN-VERMA-02/wirecheck/pull/392) | [#327](https://github.com/NAMAN-VERMA-02/wirecheck/issues/327) | Merged | Other | WC202: report a `with` on a function that lost `@contextmanager`. |
 | [#496](https://github.com/NAMAN-VERMA-02/wirecheck/pull/496) | [#435](https://github.com/NAMAN-VERMA-02/wirecheck/issues/435) | Merged | Other | WC201: report a Flask route whose path and function disagree. |
+| [#529](https://github.com/NAMAN-VERMA-02/wirecheck/pull/529) | [#313](https://github.com/NAMAN-VERMA-02/wirecheck/issues/313) | Merged | Other | WC201: check the arguments of super().method(). |
 
-## 11. ozkanerbatuhan/whisperkey
+## 12. ozkanerbatuhan/whisperkey
 
 **Repository:** https://github.com/ozkanerbatuhan/whisperkey · **Stars:** 8
 
@@ -154,9 +164,9 @@ Star counts and statuses as of 31 December 2026.
 | [#201](https://github.com/ozkanerbatuhan/whisperkey/pull/201) | [#188](https://github.com/ozkanerbatuhan/whisperkey/issues/188) | Merged | Bug fix | Saving settings no longer interrupts an active dictation. |
 | [#202](https://github.com/ozkanerbatuhan/whisperkey/pull/202) | [#195](https://github.com/ozkanerbatuhan/whisperkey/issues/195) | Merged | Feature | Added a Settings tab to edit the initial prompt and word replacements. |
 
-## 12. chetanr-25/HealthGuard-main
+## 13. chetanr-25/HealthGuard-main
 
-**Repository:** https://github.com/chetanr-25/HealthGuard-main · **Stars:** 5
+**Repository:** https://github.com/chetanr-25/HealthGuard-main · **Stars:** 6
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -164,7 +174,7 @@ Star counts and statuses as of 31 December 2026.
 | [#19](https://github.com/chetanr-25/HealthGuard-main/pull/19) | [#14](https://github.com/chetanr-25/HealthGuard-main/issues/14) | Merged | Bug fix | Saves both blood pressure values and calculates vital sign status. |
 | [#27](https://github.com/chetanr-25/HealthGuard-main/pull/27) | [#22](https://github.com/chetanr-25/HealthGuard-main/issues/22) | Merged | Bug fix | Saves and loads appointments from the database, with loading and error states. |
 
-## 13. chhavikant03/Civic-Connect
+## 14. chhavikant03/Civic-Connect
 
 **Repository:** https://github.com/chhavikant03/Civic-Connect · **Stars:** 3
 
@@ -181,7 +191,7 @@ Issues reported, no pull request yet:
 |---|---|---|
 | [#753](https://github.com/chhavikant03/Civic-Connect/issues/753) | Open | Field worker dispatch and OTP completion fail with `permission-denied`. |
 
-## 14. Code-Social/linkedin-copilot-main
+## 15. Code-Social/linkedin-copilot-main
 
 **Repository:** https://github.com/Code-Social/linkedin-copilot-main · **Stars:** 3
 
@@ -189,7 +199,7 @@ Issues reported, no pull request yet:
 |---|---|---|---|---|
 | [#70](https://github.com/Code-Social/linkedin-copilot-main/pull/70) | [#63](https://github.com/Code-Social/linkedin-copilot-main/issues/63) | Open | Bug fix | Add file extension to shared parser import so unit tests load. |
 
-## 15. manishtiwari2/indian-food-clip
+## 16. manishtiwari2/indian-food-clip
 
 **Repository:** https://github.com/manishtiwari2/indian-food-clip · **Stars:** 3
 
@@ -202,7 +212,7 @@ Issues reported, no pull request yet:
 | [#15](https://github.com/manishtiwari2/indian-food-clip/pull/15) | [#2](https://github.com/manishtiwari2/indian-food-clip/issues/2) | Merged | Docs | Wrote the related work and CNN sections of the report. |
 | [#19](https://github.com/manishtiwari2/indian-food-clip/pull/19) | — | Merged | Bug fix | Corrected a wrong accuracy range in the results summary. |
 
-## 16. alarsio-labs/alarsio-web
+## 17. alarsio-labs/alarsio-web
 
 **Repository:** https://github.com/alarsio-labs/alarsio-web · **Stars:** 2
 
@@ -235,7 +245,7 @@ Issues reported, no pull request yet:
 |---|---|---|
 | [#435](https://github.com/alarsio-labs/alarsio-web/issues/435) | Open | Owner checks for the Today view on live data. |
 
-## 17. AnandPandey/pocket-projects
+## 18. AnandPandey/pocket-projects
 
 **Repository:** https://github.com/AnandPandey/pocket-projects · **Stars:** 2
 
@@ -243,7 +253,7 @@ Issues reported, no pull request yet:
 |---|---|---|---|---|
 | [#27](https://github.com/AnandPandey/pocket-projects/pull/27) | [#11](https://github.com/AnandPandey/pocket-projects/issues/11) | Merged | Bug fix | A password of one repeated character now scores 0, with a tip explaining why. |
 
-## 18. sudheervallandas/predict-then-compile
+## 19. sudheervallandas/predict-then-compile
 
 **Repository:** https://github.com/sudheervallandas/predict-then-compile · **Stars:** 2
 
@@ -251,7 +261,7 @@ Issues reported, no pull request yet:
 |---|---|---|---|---|
 | [#63](https://github.com/sudheervallandas/predict-then-compile/pull/63) | [#59](https://github.com/sudheervallandas/predict-then-compile/issues/59) | Merged | Feature | Added an offline CrewAI example that gates tool calls with a policy. |
 
-## 19. manishtiwari2/agentic-rag-pdf
+## 20. manishtiwari2/agentic-rag-pdf
 
 **Repository:** https://github.com/manishtiwari2/agentic-rag-pdf · **Stars:** 1
 
@@ -261,7 +271,7 @@ Issues reported, no pull request yet:
 | [#56](https://github.com/manishtiwari2/agentic-rag-pdf/pull/56) | [#54](https://github.com/manishtiwari2/agentic-rag-pdf/issues/54) | Merged | Feature | Added a basic guard against prompt injection from uploaded PDFs. |
 | [#132](https://github.com/manishtiwari2/agentic-rag-pdf/pull/132) | [#53](https://github.com/manishtiwari2/agentic-rag-pdf/issues/53) | Merged | Feature | Added an optional time limit to the agent loop. |
 
-## 20. manishtiwari2/exam-seating-allocation
+## 21. manishtiwari2/exam-seating-allocation
 
 **Repository:** https://github.com/manishtiwari2/exam-seating-allocation · **Stars:** 1
 
@@ -270,7 +280,7 @@ Issues reported, no pull request yet:
 | [#2](https://github.com/manishtiwari2/exam-seating-allocation/pull/2) | — | Merged | Docs | Rewrote the README overview and feature list. |
 | [#1](https://github.com/manishtiwari2/exam-seating-allocation/pull/1) | — | Closed, not merged | Docs | Fixed heading formatting in the README. |
 
-## 21. manishtiwari2/gate-saathi
+## 22. manishtiwari2/gate-saathi
 
 **Repository:** https://github.com/manishtiwari2/gate-saathi · **Stars:** 1
 
@@ -282,7 +292,7 @@ Issues reported, no pull request yet:
 | [#32](https://github.com/manishtiwari2/gate-saathi/pull/32) | [#9](https://github.com/manishtiwari2/gate-saathi/issues/9) | Merged | Feature | Added the Razorpay Checkout popup on the pricing page. |
 | [#36](https://github.com/manishtiwari2/gate-saathi/pull/36) | — | Open | Feature | Verify the payment signature and grant Premium (part 5 of #9). |
 
-## 22. manishtiwari2/RideFair-estimater
+## 23. manishtiwari2/RideFair-estimater
 
 **Repository:** https://github.com/manishtiwari2/RideFair-estimater · **Stars:** 0
 

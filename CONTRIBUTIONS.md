@@ -2,26 +2,26 @@
 
 **Anuradha Tiwari** · [@Anuradhatiwari01](https://github.com/Anuradhatiwari01)
 
-**89 pull requests** to 21 public repositories owned by others: **77 merged**, 11 open and 1 closed. Direct commits or bug reports cover 1 more repository.
+**90 pull requests** to 21 public repositories owned by others: **77 merged**, 12 open and 1 closed. Direct commits or bug reports cover 1 more repository.
 
-Star counts and statuses as of 30 December 2026.
+Star counts and statuses as of 31 December 2026.
 
 ## Contents
 
 | # | Repository | Stars | Merged | Open |
 |--:|---|--:|--:|--:|
-| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,391 | 1 | 0 |
-| 2 | [LearningCircuit/local-deep-research](#2-learningcircuitlocal-deep-research) | 9,924 | 3 | 7 |
-| 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,722 | 2 | 2 |
+| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,394 | 1 | 0 |
+| 2 | [LearningCircuit/local-deep-research](#2-learningcircuitlocal-deep-research) | 9,927 | 3 | 7 |
+| 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,724 | 2 | 2 |
 | 4 | [AgenticResourceRegistry/AgenticResourceRegistry](#4-agenticresourceregistryagenticresourceregistry) | 4,164 | 0 | 1 |
-| 5 | [Kuldeeep18/gitcompare](#5-kuldeeep18gitcompare) | 54 | 2 | 0 |
-| 6 | [DavidVoitenko/proxy-workbench](#6-davidvoitenkoproxy-workbench) | 53 | 3 | 0 |
+| 5 | [DavidVoitenko/proxy-workbench](#5-davidvoitenkoproxy-workbench) | 54 | 3 | 0 |
+| 6 | [Kuldeeep18/gitcompare](#6-kuldeeep18gitcompare) | 54 | 2 | 0 |
 | 7 | [priyanshiy1312-ui/Sprout](#7-priyanshiy1312-uisprout) | 25 | 1 | 0 |
-| 8 | [manishtiwari2/system-design-lab](#8-manishtiwari2system-design-lab) | 19 | 10 | 0 |
-| 9 | [Mayanknishad9/agentleak](#9-mayanknishad9agentleak) | 19 | 1 | 0 |
+| 8 | [Mayanknishad9/agentleak](#8-mayanknishad9agentleak) | 20 | 1 | 0 |
+| 9 | [manishtiwari2/system-design-lab](#9-manishtiwari2system-design-lab) | 19 | 10 | 0 |
 | 10 | [NAMAN-VERMA-02/wirecheck](#10-naman-verma-02wirecheck) | 12 | 5 | 0 |
 | 11 | [ozkanerbatuhan/whisperkey](#11-ozkanerbatuhanwhisperkey) | 8 | 6 | 0 |
-| 12 | [chetanr-25/HealthGuard-main](#12-chetanr-25healthguard-main) | 4 | 3 | 0 |
+| 12 | [chetanr-25/HealthGuard-main](#12-chetanr-25healthguard-main) | 5 | 3 | 0 |
 | 13 | [chhavikant03/Civic-Connect](#13-chhavikant03civic-connect) | 3 | 4 | 0 |
 | 14 | [Code-Social/linkedin-copilot-main](#14-code-sociallinkedin-copilot-main) | 3 | 0 | 1 |
 | 15 | [manishtiwari2/indian-food-clip](#15-manishtiwari2indian-food-clip) | 3 | 6 | 0 |
@@ -30,12 +30,12 @@ Star counts and statuses as of 30 December 2026.
 | 18 | [sudheervallandas/predict-then-compile](#18-sudheervallandaspredict-then-compile) | 2 | 1 | 0 |
 | 19 | [manishtiwari2/agentic-rag-pdf](#19-manishtiwari2agentic-rag-pdf) | 1 | 3 | 0 |
 | 20 | [manishtiwari2/exam-seating-allocation](#20-manishtiwari2exam-seating-allocation) | 1 | 1 | 0 |
-| 21 | [manishtiwari2/gate-saathi](#21-manishtiwari2gate-saathi) | 1 | 4 | 0 |
+| 21 | [manishtiwari2/gate-saathi](#21-manishtiwari2gate-saathi) | 1 | 4 | 1 |
 | 22 | [manishtiwari2/RideFair-estimater](#22-manishtiwari2ridefair-estimater) | 0 | 0 | 0 |
 
 ## 1. firstcontributions/first-contributions
 
-**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,391
+**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,394
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -43,7 +43,7 @@ Star counts and statuses as of 30 December 2026.
 
 ## 2. LearningCircuit/local-deep-research
 
-**Repository:** https://github.com/LearningCircuit/local-deep-research · **Stars:** 9,924
+**Repository:** https://github.com/LearningCircuit/local-deep-research · **Stars:** 9,927
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -60,7 +60,7 @@ Star counts and statuses as of 30 December 2026.
 
 ## 3. repowise-dev/repowise
 
-**Repository:** https://github.com/repowise-dev/repowise · **Stars:** 8,722
+**Repository:** https://github.com/repowise-dev/repowise · **Stars:** 8,724
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -77,7 +77,17 @@ Star counts and statuses as of 30 December 2026.
 |---|---|---|---|---|
 | [#2262](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/pull/2262) | [#2082](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2082) | Open | Tests | Adds 26 unit tests for the OpenCode adapter. |
 
-## 5. Kuldeeep18/gitcompare
+## 5. DavidVoitenko/proxy-workbench
+
+**Repository:** https://github.com/DavidVoitenko/proxy-workbench · **Stars:** 54
+
+| PR | Issue | Status | Type | Change |
+|---|---|---|---|---|
+| [#213](https://github.com/DavidVoitenko/proxy-workbench/pull/213) | [#151](https://github.com/DavidVoitenko/proxy-workbench/issues/151) | Merged | Feature | Added an example that converts a proxy list into an Xray config. |
+| [#224](https://github.com/DavidVoitenko/proxy-workbench/pull/224) | [#150](https://github.com/DavidVoitenko/proxy-workbench/issues/150) | Merged | Feature | Added an example that prints a proxy list as a Markdown table, leaving out logins. |
+| [#237](https://github.com/DavidVoitenko/proxy-workbench/pull/237) | [#142](https://github.com/DavidVoitenko/proxy-workbench/issues/142) | Merged | Feature | Adds an example that converts a proxy list into a 3proxy config. |
+
+## 6. Kuldeeep18/gitcompare
 
 **Repository:** https://github.com/Kuldeeep18/gitcompare · **Stars:** 54
 
@@ -85,16 +95,6 @@ Star counts and statuses as of 30 December 2026.
 |---|---|---|---|---|
 | [#90](https://github.com/Kuldeeep18/gitcompare/pull/90) | [#78](https://github.com/Kuldeeep18/gitcompare/issues/78) | Merged | Refactor | Moved the comparison export to strict TypeScript and added success and error feedback. |
 | [#110](https://github.com/Kuldeeep18/gitcompare/pull/110) | [#79](https://github.com/Kuldeeep18/gitcompare/issues/79) | Merged | Feature | Connected analytics and leaderboard: shareable `?username=` links and Save to Leaderboard. |
-
-## 6. DavidVoitenko/proxy-workbench
-
-**Repository:** https://github.com/DavidVoitenko/proxy-workbench · **Stars:** 53
-
-| PR | Issue | Status | Type | Change |
-|---|---|---|---|---|
-| [#213](https://github.com/DavidVoitenko/proxy-workbench/pull/213) | [#151](https://github.com/DavidVoitenko/proxy-workbench/issues/151) | Merged | Feature | Added an example that converts a proxy list into an Xray config. |
-| [#224](https://github.com/DavidVoitenko/proxy-workbench/pull/224) | [#150](https://github.com/DavidVoitenko/proxy-workbench/issues/150) | Merged | Feature | Added an example that prints a proxy list as a Markdown table, leaving out logins. |
-| [#237](https://github.com/DavidVoitenko/proxy-workbench/pull/237) | [#142](https://github.com/DavidVoitenko/proxy-workbench/issues/142) | Merged | Feature | Adds an example that converts a proxy list into a 3proxy config. |
 
 ## 7. priyanshiy1312-ui/Sprout
 
@@ -104,7 +104,15 @@ Star counts and statuses as of 30 December 2026.
 |---|---|---|---|---|
 | [#61](https://github.com/priyanshiy1312-ui/Sprout/pull/61) | [#30](https://github.com/priyanshiy1312-ui/Sprout/issues/30) | Merged | Feature | Add optional multi-device sync with Supabase. |
 
-## 8. manishtiwari2/system-design-lab
+## 8. Mayanknishad9/agentleak
+
+**Repository:** https://github.com/Mayanknishad9/agentleak · **Stars:** 20
+
+| PR | Issue | Status | Type | Change |
+|---|---|---|---|---|
+| [#14](https://github.com/Mayanknishad9/agentleak/pull/14) | [#1](https://github.com/Mayanknishad9/agentleak/issues/1) | Merged | Feature | Added a detection rule for Discord bot tokens. |
+
+## 9. manishtiwari2/system-design-lab
 
 **Repository:** https://github.com/manishtiwari2/system-design-lab · **Stars:** 19
 
@@ -120,14 +128,6 @@ Star counts and statuses as of 30 December 2026.
 | [#53](https://github.com/manishtiwari2/system-design-lab/pull/53) | [#35](https://github.com/manishtiwari2/system-design-lab/issues/35) | Merged | Feature | Added a job scheduler design that survives scheduler and worker crashes. |
 | [#56](https://github.com/manishtiwari2/system-design-lab/pull/56) | [#28](https://github.com/manishtiwari2/system-design-lab/issues/28) | Merged | Docs | Added an accessibility issue template. |
 | [#59](https://github.com/manishtiwari2/system-design-lab/pull/59) | — | Merged | Docs | Verify production claims in Chapter 06 (Message Queue). |
-
-## 9. Mayanknishad9/agentleak
-
-**Repository:** https://github.com/Mayanknishad9/agentleak · **Stars:** 19
-
-| PR | Issue | Status | Type | Change |
-|---|---|---|---|---|
-| [#14](https://github.com/Mayanknishad9/agentleak/pull/14) | [#1](https://github.com/Mayanknishad9/agentleak/issues/1) | Merged | Feature | Added a detection rule for Discord bot tokens. |
 
 ## 10. NAMAN-VERMA-02/wirecheck
 
@@ -156,7 +156,7 @@ Star counts and statuses as of 30 December 2026.
 
 ## 12. chetanr-25/HealthGuard-main
 
-**Repository:** https://github.com/chetanr-25/HealthGuard-main · **Stars:** 4
+**Repository:** https://github.com/chetanr-25/HealthGuard-main · **Stars:** 5
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -280,6 +280,7 @@ Issues reported, no pull request yet:
 | [#30](https://github.com/manishtiwari2/gate-saathi/pull/30) | — | Merged | Bug fix | Fixed a database migration that made `prisma migrate dev` fail. |
 | [#31](https://github.com/manishtiwari2/gate-saathi/pull/31) | [#9](https://github.com/manishtiwari2/gate-saathi/issues/9) | Merged | Feature | Added the checkout API that creates Razorpay orders. |
 | [#32](https://github.com/manishtiwari2/gate-saathi/pull/32) | [#9](https://github.com/manishtiwari2/gate-saathi/issues/9) | Merged | Feature | Added the Razorpay Checkout popup on the pricing page. |
+| [#36](https://github.com/manishtiwari2/gate-saathi/pull/36) | — | Open | Feature | Verify the payment signature and grant Premium (part 5 of #9). |
 
 ## 22. manishtiwari2/RideFair-estimater
 

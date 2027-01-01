@@ -13,9 +13,9 @@ All repositories, pull requests, issues and descriptions.
 <!-- stats:start -->
 | PRs | Merged | Open | Repos |
 |:-:|:-:|:-:|:-:|
-| **94** | **80** | **13** | **20** |
+| **94** | **81** | **12** | **20** |
 
-Public repositories owned by others; Repos counts those with merged work. As of 31 December 2026.
+Public repositories owned by others; Repos counts those with merged work. As of 1 January 2027.
 <!-- stats:end -->
 
 ## Featured contributions

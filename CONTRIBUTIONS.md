@@ -2,29 +2,29 @@
 
 **Anuradha Tiwari** · [@Anuradhatiwari01](https://github.com/Anuradhatiwari01)
 
-**94 pull requests** to 22 public repositories owned by others: **80 merged**, 13 open and 1 closed. Direct commits or bug reports cover 1 more repository.
+**94 pull requests** to 22 public repositories owned by others: **81 merged**, 12 open and 1 closed. Direct commits or bug reports cover 1 more repository.
 
-Star counts and statuses as of 31 December 2026.
+Star counts and statuses as of 1 January 2027.
 
 ## Contents
 
 | # | Repository | Stars | Merged | Open |
 |--:|---|--:|--:|--:|
-| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,404 | 1 | 0 |
+| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,405 | 1 | 0 |
 | 2 | [LearningCircuit/local-deep-research](#2-learningcircuitlocal-deep-research) | 9,930 | 3 | 7 |
-| 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,729 | 2 | 2 |
+| 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,731 | 2 | 2 |
 | 4 | [AgenticResourceRegistry/AgenticResourceRegistry](#4-agenticresourceregistryagenticresourceregistry) | 4,165 | 0 | 1 |
-| 5 | [Kuldeeep18/gitcompare](#5-kuldeeep18gitcompare) | 62 | 2 | 0 |
+| 5 | [Kuldeeep18/gitcompare](#5-kuldeeep18gitcompare) | 63 | 2 | 0 |
 | 6 | [DavidVoitenko/proxy-workbench](#6-davidvoitenkoproxy-workbench) | 56 | 3 | 0 |
-| 7 | [priyanshiy1312-ui/Sprout](#7-priyanshiy1312-uisprout) | 26 | 1 | 0 |
+| 7 | [priyanshiy1312-ui/Sprout](#7-priyanshiy1312-uisprout) | 27 | 1 | 0 |
 | 8 | [Mayanknishad9/agentleak](#8-mayanknishad9agentleak) | 23 | 1 | 0 |
 | 9 | [manishtiwari2/system-design-lab](#9-manishtiwari2system-design-lab) | 21 | 10 | 0 |
 | 10 | [ShashankS1011/Annapurna](#10-shashanks1011annapurna) | 16 | 2 | 0 |
-| 11 | [NAMAN-VERMA-02/wirecheck](#11-naman-verma-02wirecheck) | 13 | 6 | 1 |
+| 11 | [NAMAN-VERMA-02/wirecheck](#11-naman-verma-02wirecheck) | 14 | 7 | 0 |
 | 12 | [ozkanerbatuhan/whisperkey](#12-ozkanerbatuhanwhisperkey) | 9 | 6 | 0 |
 | 13 | [chetanr-25/HealthGuard-main](#13-chetanr-25healthguard-main) | 6 | 3 | 0 |
-| 14 | [chhavikant03/Civic-Connect](#14-chhavikant03civic-connect) | 3 | 4 | 0 |
-| 15 | [Code-Social/linkedin-copilot-main](#15-code-sociallinkedin-copilot-main) | 3 | 0 | 1 |
+| 14 | [Code-Social/linkedin-copilot-main](#14-code-sociallinkedin-copilot-main) | 4 | 0 | 1 |
+| 15 | [chhavikant03/Civic-Connect](#15-chhavikant03civic-connect) | 3 | 4 | 0 |
 | 16 | [manishtiwari2/indian-food-clip](#16-manishtiwari2indian-food-clip) | 3 | 6 | 0 |
 | 17 | [alarsio-labs/alarsio-web](#17-alarsio-labsalarsio-web) | 2 | 20 | 0 |
 | 18 | [AnandPandey/pocket-projects](#18-anandpandeypocket-projects) | 2 | 1 | 0 |
@@ -36,7 +36,7 @@ Star counts and statuses as of 31 December 2026.
 
 ## 1. firstcontributions/first-contributions
 
-**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,404
+**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,405
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -61,7 +61,7 @@ Star counts and statuses as of 31 December 2026.
 
 ## 3. repowise-dev/repowise
 
-**Repository:** https://github.com/repowise-dev/repowise · **Stars:** 8,729
+**Repository:** https://github.com/repowise-dev/repowise · **Stars:** 8,731
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -80,7 +80,7 @@ Star counts and statuses as of 31 December 2026.
 
 ## 5. Kuldeeep18/gitcompare
 
-**Repository:** https://github.com/Kuldeeep18/gitcompare · **Stars:** 62
+**Repository:** https://github.com/Kuldeeep18/gitcompare · **Stars:** 63
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -99,7 +99,7 @@ Star counts and statuses as of 31 December 2026.
 
 ## 7. priyanshiy1312-ui/Sprout
 
-**Repository:** https://github.com/priyanshiy1312-ui/Sprout · **Stars:** 26
+**Repository:** https://github.com/priyanshiy1312-ui/Sprout · **Stars:** 27
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -141,7 +141,7 @@ Star counts and statuses as of 31 December 2026.
 
 ## 11. NAMAN-VERMA-02/wirecheck
 
-**Repository:** https://github.com/NAMAN-VERMA-02/wirecheck · **Stars:** 13
+**Repository:** https://github.com/NAMAN-VERMA-02/wirecheck · **Stars:** 14
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -151,7 +151,7 @@ Star counts and statuses as of 31 December 2026.
 | [#392](https://github.com/NAMAN-VERMA-02/wirecheck/pull/392) | [#327](https://github.com/NAMAN-VERMA-02/wirecheck/issues/327) | Merged | Other | WC202: report a `with` on a function that lost `@contextmanager`. |
 | [#496](https://github.com/NAMAN-VERMA-02/wirecheck/pull/496) | [#435](https://github.com/NAMAN-VERMA-02/wirecheck/issues/435) | Merged | Other | WC201: report a Flask route whose path and function disagree. |
 | [#529](https://github.com/NAMAN-VERMA-02/wirecheck/pull/529) | [#313](https://github.com/NAMAN-VERMA-02/wirecheck/issues/313) | Merged | Other | WC201: check the arguments of super().method(). |
-| [#538](https://github.com/NAMAN-VERMA-02/wirecheck/pull/538) | [#326](https://github.com/NAMAN-VERMA-02/wirecheck/issues/326) | Open | Other | WC202: report a function that becomes a generator. |
+| [#538](https://github.com/NAMAN-VERMA-02/wirecheck/pull/538) | [#326](https://github.com/NAMAN-VERMA-02/wirecheck/issues/326) | Merged | Other | WC202: report a function that becomes a generator. |
 
 ## 12. ozkanerbatuhan/whisperkey
 
@@ -176,7 +176,15 @@ Star counts and statuses as of 31 December 2026.
 | [#19](https://github.com/chetanr-25/HealthGuard-main/pull/19) | [#14](https://github.com/chetanr-25/HealthGuard-main/issues/14) | Merged | Bug fix | Saves both blood pressure values and calculates vital sign status. |
 | [#27](https://github.com/chetanr-25/HealthGuard-main/pull/27) | [#22](https://github.com/chetanr-25/HealthGuard-main/issues/22) | Merged | Bug fix | Saves and loads appointments from the database, with loading and error states. |
 
-## 14. chhavikant03/Civic-Connect
+## 14. Code-Social/linkedin-copilot-main
+
+**Repository:** https://github.com/Code-Social/linkedin-copilot-main · **Stars:** 4
+
+| PR | Issue | Status | Type | Change |
+|---|---|---|---|---|
+| [#70](https://github.com/Code-Social/linkedin-copilot-main/pull/70) | [#63](https://github.com/Code-Social/linkedin-copilot-main/issues/63) | Open | Bug fix | Add file extension to shared parser import so unit tests load. |
+
+## 15. chhavikant03/Civic-Connect
 
 **Repository:** https://github.com/chhavikant03/Civic-Connect · **Stars:** 3
 
@@ -192,14 +200,6 @@ Issues reported, no pull request yet:
 | Issue | Status | Report |
 |---|---|---|
 | [#753](https://github.com/chhavikant03/Civic-Connect/issues/753) | Open | Field worker dispatch and OTP completion fail with `permission-denied`. |
-
-## 15. Code-Social/linkedin-copilot-main
-
-**Repository:** https://github.com/Code-Social/linkedin-copilot-main · **Stars:** 3
-
-| PR | Issue | Status | Type | Change |
-|---|---|---|---|---|
-| [#70](https://github.com/Code-Social/linkedin-copilot-main/pull/70) | [#63](https://github.com/Code-Social/linkedin-copilot-main/issues/63) | Open | Bug fix | Add file extension to shared parser import so unit tests load. |
 
 ## 16. manishtiwari2/indian-food-clip
 

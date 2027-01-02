@@ -13,7 +13,7 @@ All repositories, pull requests, issues and descriptions.
 <!-- stats:start -->
 | PRs | Merged | Open | Repos |
 |:-:|:-:|:-:|:-:|
-| **102** | **86** | **15** | **21** |
+| **102** | **87** | **14** | **21** |
 
 Public repositories owned by others; Repos counts those with merged work. As of 2 January 2027.
 <!-- stats:end -->

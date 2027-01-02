@@ -2,28 +2,28 @@
 
 **Anuradha Tiwari** · [@Anuradhatiwari01](https://github.com/Anuradhatiwari01)
 
-**99 pull requests** to 23 public repositories owned by others: **81 merged**, 17 open and 1 closed. Direct commits or bug reports cover 1 more repository.
+**102 pull requests** to 23 public repositories owned by others: **86 merged**, 15 open and 1 closed. Direct commits or bug reports cover 1 more repository.
 
-Star counts and statuses as of 1 January 2027.
+Star counts and statuses as of 2 January 2027.
 
 ## Contents
 
 | # | Repository | Stars | Merged | Open |
 |--:|---|--:|--:|--:|
-| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,414 | 1 | 0 |
-| 2 | [LearningCircuit/local-deep-research](#2-learningcircuitlocal-deep-research) | 9,931 | 3 | 7 |
-| 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,738 | 2 | 2 |
-| 4 | [AgenticResourceRegistry/AgenticResourceRegistry](#4-agenticresourceregistryagenticresourceregistry) | 4,167 | 0 | 1 |
+| 1 | [firstcontributions/first-contributions](#1-firstcontributionsfirst-contributions) | 57,423 | 1 | 0 |
+| 2 | [LearningCircuit/local-deep-research](#2-learningcircuitlocal-deep-research) | 9,934 | 3 | 7 |
+| 3 | [repowise-dev/repowise](#3-repowise-devrepowise) | 8,741 | 2 | 2 |
+| 4 | [AgenticResourceRegistry/AgenticResourceRegistry](#4-agenticresourceregistryagenticresourceregistry) | 4,166 | 0 | 1 |
 | 5 | [Kuldeeep18/gitcompare](#5-kuldeeep18gitcompare) | 68 | 2 | 0 |
-| 6 | [DavidVoitenko/proxy-workbench](#6-davidvoitenkoproxy-workbench) | 56 | 3 | 0 |
+| 6 | [DavidVoitenko/proxy-workbench](#6-davidvoitenkoproxy-workbench) | 57 | 3 | 0 |
 | 7 | [priyanshiy1312-ui/Sprout](#7-priyanshiy1312-uisprout) | 28 | 1 | 0 |
-| 8 | [manishtiwari2/system-design-lab](#8-manishtiwari2system-design-lab) | 26 | 10 | 0 |
-| 9 | [Mayanknishad9/agentleak](#9-mayanknishad9agentleak) | 24 | 1 | 0 |
-| 10 | [NAMAN-VERMA-02/wirecheck](#10-naman-verma-02wirecheck) | 20 | 7 | 1 |
-| 11 | [ShashankS1011/Annapurna](#11-shashanks1011annapurna) | 19 | 2 | 1 |
+| 8 | [manishtiwari2/system-design-lab](#8-manishtiwari2system-design-lab) | 27 | 10 | 0 |
+| 9 | [Mayanknishad9/agentleak](#9-mayanknishad9agentleak) | 25 | 1 | 0 |
+| 10 | [NAMAN-VERMA-02/wirecheck](#10-naman-verma-02wirecheck) | 23 | 9 | 0 |
+| 11 | [ShashankS1011/Annapurna](#11-shashanks1011annapurna) | 19 | 4 | 1 |
 | 12 | [ozkanerbatuhan/whisperkey](#12-ozkanerbatuhanwhisperkey) | 9 | 6 | 0 |
 | 13 | [chetanr-25/HealthGuard-main](#13-chetanr-25healthguard-main) | 7 | 3 | 1 |
-| 14 | [CoderSoham345/CivicPulse](#14-codersoham345civicpulse) | 6 | 0 | 2 |
+| 14 | [CoderSoham345/CivicPulse](#14-codersoham345civicpulse) | 6 | 1 | 1 |
 | 15 | [Code-Social/linkedin-copilot-main](#15-code-sociallinkedin-copilot-main) | 4 | 0 | 1 |
 | 16 | [chhavikant03/Civic-Connect](#16-chhavikant03civic-connect) | 3 | 4 | 0 |
 | 17 | [manishtiwari2/indian-food-clip](#17-manishtiwari2indian-food-clip) | 3 | 6 | 0 |
@@ -37,7 +37,7 @@ Star counts and statuses as of 1 January 2027.
 
 ## 1. firstcontributions/first-contributions
 
-**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,414
+**Repository:** https://github.com/firstcontributions/first-contributions · **Stars:** 57,423
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ Star counts and statuses as of 1 January 2027.
 
 ## 2. LearningCircuit/local-deep-research
 
-**Repository:** https://github.com/LearningCircuit/local-deep-research · **Stars:** 9,931
+**Repository:** https://github.com/LearningCircuit/local-deep-research · **Stars:** 9,934
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -62,7 +62,7 @@ Star counts and statuses as of 1 January 2027.
 
 ## 3. repowise-dev/repowise
 
-**Repository:** https://github.com/repowise-dev/repowise · **Stars:** 8,738
+**Repository:** https://github.com/repowise-dev/repowise · **Stars:** 8,741
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ Star counts and statuses as of 1 January 2027.
 
 ## 4. AgenticResourceRegistry/AgenticResourceRegistry
 
-**Repository:** https://github.com/AgenticResourceRegistry/AgenticResourceRegistry · **Stars:** 4,167
+**Repository:** https://github.com/AgenticResourceRegistry/AgenticResourceRegistry · **Stars:** 4,166
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -90,7 +90,7 @@ Star counts and statuses as of 1 January 2027.
 
 ## 6. DavidVoitenko/proxy-workbench
 
-**Repository:** https://github.com/DavidVoitenko/proxy-workbench · **Stars:** 56
+**Repository:** https://github.com/DavidVoitenko/proxy-workbench · **Stars:** 57
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -108,7 +108,7 @@ Star counts and statuses as of 1 January 2027.
 
 ## 8. manishtiwari2/system-design-lab
 
-**Repository:** https://github.com/manishtiwari2/system-design-lab · **Stars:** 26
+**Repository:** https://github.com/manishtiwari2/system-design-lab · **Stars:** 27
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -125,7 +125,7 @@ Star counts and statuses as of 1 January 2027.
 
 ## 9. Mayanknishad9/agentleak
 
-**Repository:** https://github.com/Mayanknishad9/agentleak · **Stars:** 24
+**Repository:** https://github.com/Mayanknishad9/agentleak · **Stars:** 25
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -133,7 +133,7 @@ Star counts and statuses as of 1 January 2027.
 
 ## 10. NAMAN-VERMA-02/wirecheck
 
-**Repository:** https://github.com/NAMAN-VERMA-02/wirecheck · **Stars:** 20
+**Repository:** https://github.com/NAMAN-VERMA-02/wirecheck · **Stars:** 23
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
@@ -144,7 +144,8 @@ Star counts and statuses as of 1 January 2027.
 | [#496](https://github.com/NAMAN-VERMA-02/wirecheck/pull/496) | [#435](https://github.com/NAMAN-VERMA-02/wirecheck/issues/435) | Merged | Other | WC201: report a Flask route whose path and function disagree. |
 | [#529](https://github.com/NAMAN-VERMA-02/wirecheck/pull/529) | [#313](https://github.com/NAMAN-VERMA-02/wirecheck/issues/313) | Merged | Other | WC201: check the arguments of super().method(). |
 | [#538](https://github.com/NAMAN-VERMA-02/wirecheck/pull/538) | [#326](https://github.com/NAMAN-VERMA-02/wirecheck/issues/326) | Merged | Other | WC202: report a function that becomes a generator. |
-| [#759](https://github.com/NAMAN-VERMA-02/wirecheck/pull/759) | [#253](https://github.com/NAMAN-VERMA-02/wirecheck/issues/253) | Open | Other | WC201: count arguments written as *[...] and **{...}. |
+| [#759](https://github.com/NAMAN-VERMA-02/wirecheck/pull/759) | [#253](https://github.com/NAMAN-VERMA-02/wirecheck/issues/253) | Merged | Other | WC201: count arguments written as *[...] and **{...}. |
+| [#766](https://github.com/NAMAN-VERMA-02/wirecheck/pull/766) | [#257](https://github.com/NAMAN-VERMA-02/wirecheck/issues/257) | Merged | Other | WC201: report a method that is used without calling it. |
 
 ## 11. ShashankS1011/Annapurna
 
@@ -154,7 +155,9 @@ Star counts and statuses as of 1 January 2027.
 |---|---|---|---|---|
 | [#488](https://github.com/ShashankS1011/Annapurna/pull/488) | [#214](https://github.com/ShashankS1011/Annapurna/issues/214) | Merged | Tests | Cover label copying on recipe duplicate. |
 | [#508](https://github.com/ShashankS1011/Annapurna/pull/508) | [#208](https://github.com/ShashankS1011/Annapurna/issues/208) | Merged | Feature | Add category filter chips to the grocery list. |
-| [#574](https://github.com/ShashankS1011/Annapurna/pull/574) | [#202](https://github.com/ShashankS1011/Annapurna/issues/202) | Open | Feature | Add Snooze to the backup reminder and localize the expiry separator. |
+| [#574](https://github.com/ShashankS1011/Annapurna/pull/574) | [#202](https://github.com/ShashankS1011/Annapurna/issues/202) | Merged | Feature | Add Snooze to the backup reminder and localize the expiry separator. |
+| [#587](https://github.com/ShashankS1011/Annapurna/pull/587) | [#558](https://github.com/ShashankS1011/Annapurna/issues/558) | Merged | Bug fix | Translate storage breakdown and clarify Hindi backup text. |
+| [#588](https://github.com/ShashankS1011/Annapurna/pull/588) | — | Open | Bug fix | Translate Hindi and Marathi text in Tamil strings. |
 
 ## 12. ozkanerbatuhan/whisperkey
 
@@ -186,7 +189,7 @@ Star counts and statuses as of 1 January 2027.
 
 | PR | Issue | Status | Type | Change |
 |---|---|---|---|---|
-| [#59](https://github.com/CoderSoham345/CivicPulse/pull/59) | [#2](https://github.com/CoderSoham345/CivicPulse/issues/2) | Open | Feature | Add accessible empty state with Reset Filters. |
+| [#59](https://github.com/CoderSoham345/CivicPulse/pull/59) | [#2](https://github.com/CoderSoham345/CivicPulse/issues/2) | Merged | Feature | Add accessible empty state with Reset Filters. |
 | [#60](https://github.com/CoderSoham345/CivicPulse/pull/60) | — | Open | Bug fix | Remove merge leftovers that break the build. |
 
 ## 15. Code-Social/linkedin-copilot-main
